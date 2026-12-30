@@ -1,5 +1,7 @@
 # What does a clinical AI safety statement rule out?
 
+> **New in version 5 (awaiting physician checks):** [No harm found, but how did they look?](v5/manuscript.md) compares harm reporting in 152 AI trials and 108 non-AI trials. See the [v5 folder](v5/). Version 4 below is unchanged.
+
 [Read the nine-page paper](Clinical_AI_safety_claims_v4.pdf) · [Editable manuscript](manuscript.md) · [Evidence ledger](ledger.csv) · [Methods](METHODS.md)
 
 **Exploratory research, version 4, 30 December 2026.** This is an AI-assisted working paper awaiting human review. It has not been independently adjudicated or peer reviewed.
