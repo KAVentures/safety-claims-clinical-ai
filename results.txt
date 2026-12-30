@@ -1,0 +1,16 @@
+Counter({'observation': 9, 'interpretation': 8, 'attribution': 3, 'objective': 1, 'signal review': 1}) Counter({'scope-limited': 14, 'outside zero rows': 5, 'assumed zero': 2, 'objective': 1})
+drug reactions [11.667, 10.833, 0.833, -7.388, 9.069] 1.0769230769230769
+any adverse event [36.066, 11.351, 24.714, 16.197, 32.839] 3.1772053083528493
+1 14 2 4
+0.75 14 2 3
+0.5 14 1 3
+0.25 14 1 3
+0.1 14 1 2
+v2 threshold diagnostic only 20 [12, 7, 4]
+v2 threshold diagnostic only 19 [11, 6, 4]
+additional comparison participants to remove observed gap 46
+equal true risks detection ratio 3.1772053083528493 maximum comparator detection under equality 0.31474201474201474
+12-month absence only 29 9.038546743464776 points; additional attendees required 17
+either absence 29 53 max overlap compatible with erasure 7
+[{'missing_allowed': '12 months', 'lower_pp': 9.038546743464776, 'upper_pp': 38.921872692364495}, {'missing_allowed': 'either visit', 'lower_pp': -3.9344262295081975, 'upper_pp': 49.304386353566684}, {'missing_allowed': 'unrestricted', 'lower_pp': -63.934426229508205, 'upper_pp': 88.64864864864865}]
+Fixed-frame chance >=80% ['Huang']

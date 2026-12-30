@@ -1,0 +1,41 @@
+FRAME A n=50 | median total 159.0 median AI arm 70.5
+median chance of seeing 1/1000: total 0.147 AI arm 0.0681
+>=80% see: total 6 AI arm 6 ['Dean', 'Fritz', 'Harry', 'Lin', 'Manz', 'Yao']
+>=80% 0.1v0.2: total 3 AI arm 1 ['Yao']
+full text read 34 harm method {'yes': 3, 'partial': 4, 'none': 27}
+reassuring among full text 9 {'yes': 1, 'partial': 2, 'none': 6} ['Carrasco-Hernandez', 'Dean', 'Jayakumar', 'Li', 'Li', 'Mathioudakis', 'Nayak', 'Sadeh-Sharvit', 'Seol']
+
+CLAIMS n 22 cannot exclude 1/1000: 19 cannot exclude 1/100: 13 median bound /1000 19.685
+methods {'yes': 5, 'partial': 4, 'none': 10, 'not visible': 3}
+CONCERN 2025 C 0.09 none
+MASAI 2023/2026 C 0.2 yes
+Oesophageal AI endoscopy 2023 C 0.51 not visible
+Dean 2022 A 1.29 partial
+Agweyu (Kenya) 2026 C 1.35 yes
+GOLDEN BRIDGE II 2026 C 1.83 yes
+MADLAD 2026 C 2.02 partial
+COLO-DETECT 2024 C 3.63 yes
+Gong 2020 A+B 8.4 not visible
+PULsE-AI 2022 C 11.68 none
+Mathioudakis 2025 A 16.24 none
+Pavel 2020 B 23.13 none
+Seol 2021 A+B 32.74 none
+Walker HA-VTE 2023 C 39.67 partial
+Jayakumar 2021 A 42.49 none
+Shimabukuro 2017 B 43.73 none
+Nimri 2020 B 53.97 not visible
+Li Y 2024 A 60.5 none
+Carrasco-Hernandez 2020 A 76.9 yes
+Sadeh-Sharvit 2023 A+B 122.12 none
+Li G 2025 A 127.31 partial
+Nayak 2023 A 170.75 none
+
+LARGE n 29 not in draft 23
+total known 29 see 29 0.1v0.2 18 1.0v1.1 3 ['TRICORDER (AI stethoscope)', 'MASAI (mammography)', 'LungIMPACT (chest X-ray)']
+ai_arm known 29 see 22 0.1v0.2 10 1.0v1.1 1 ['TRICORDER (AI stethoscope)']
+contact known 20 see 9 0.1v0.2 4 1.0v1.1 0 []
+same 20 trials with contact count: 0.1v0.2 total/arm/contact 12 7 4
+full text 15 {'yes': ['MASAI (mammography)', 'GOLDEN BRIDGE II (stroke)'], 'partial': ['Walker (HA-VTE)', 'Dean (pneumonia)', 'MADLAD (ambulance dispatch)'], 'none': ['TRICORDER (AI stethoscope)', 'LungIMPACT (chest X-ray)', 'CONCERN (deterioration)', 'PULsE-AI (AF screening)', 'Manz (oncology nudges)', 'Huang (VTE)', 'Tsai (low EF inpatients)', 'Keim-Malpass (CoMET)', 'Fritz (ORACLE)', 'Hwang (emergency X-ray)']}
+
+TWO-ARM per arm 80%, one-sided 5%: {'0.001 vs 0.002': 18517, '0.01 vs 0.011': 128468, '0.05 vs 0.051': 592902}
+best known-background thresholds check: 8764 0.8 63875 0.8

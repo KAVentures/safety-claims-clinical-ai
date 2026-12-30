@@ -1,0 +1,51 @@
+ref,ai_arm,arm_basis,read,harm_method,reassuring,note
+23,55,paper,full,none,0,Adaptive arm; three arms
+24,308,paper,abstract,not visible,0,
+25,22,paper,full,none,0,
+26,61,paper,full,none,0,
+28,120,paper,full,yes,1,Drug side effects only
+29,2312,paper,full,partial,1,Before/after rollout; tool used in 67% of eligible patients; readmission defined but no adverse events
+30,510,paper,abstract,not visible,0,
+31,62,paper,full,none,0,Crossover: everyone exposed
+33,34,paper,full,none,0,
+34,2536,paper,full,none,0,Case reviews; death and AKI used to score prediction accuracy
+35,50,paper,full,none,0,Two chatbot arms
+36,355,paper,abstract,not visible,1,
+37,500,paper,abstract,not visible,0,
+38,2981,paper,full,none,0,Guideline algorithm - not described as AI
+39,24,paper,full,none,0,
+40,35,paper,full,none,0,105 randomised; 94 completers analysed
+41,50,paper,full,none,0,Loose remark that approach may ensure safety; not counted
+42,69,paper,full,none,1,
+44,300,half assumed,full,none,0,Per-arm n not in text
+45,72,half assumed,metadata,not visible,0,
+46,195,paper,abstract,not visible,0,Groups B and C
+47,22,paper,full,partial,1,Safety named as outcome; no method given
+48,48,paper,full,none,1,
+49,8001,secondary source,abstract,not visible,0,
+50,34,paper,full,none,0,
+51,14,paper,full,none,0,
+52,2261,paper,full,none,0,High-risk patients in both periods (upper bound on nudge-eligible)
+53,183,paper,full,none,1,More adverse events in AI arm; none attributed
+54,16,paper,full,none,1,
+55,21,paper,abstract,not visible,0,
+56,242,paper,full,none,0,
+57,213,half assumed,metadata,not visible,0,
+58,168,paper,full,none,0,Review lists n=439; paper randomised 278
+59,88,paper,full,yes,0,
+60,341,secondary source,abstract,not visible,0,
+61,23,paper,full,none,1,
+62,90,paper,full,none,1,
+63,50,paper,full,none,0,Both arms used the assistant
+64,26,paper,full,none,0,
+65,158,paper,abstract,not visible,0,Summary says 294 recruited; abstract says 396
+66,30,paper,full,none,0,
+67,25,half assumed,metadata,not visible,0,
+68,308,secondary source,metadata,not visible,0,
+69,50,paper,full,none,0,
+70,30,paper,full,partial,0,CPAP side effects recorded
+71,230,design,metadata,not visible,0,Tandem: everyone exposed
+72,484,secondary source,metadata,not visible,0,Review n=962 belongs to a different Wang 2020 trial than the paper it cites (tandem; n=369)
+73,31,paper,full,yes,0,
+75,19,paper,full,partial,0,Participants could report reactions; no results given
+76,11573,paper,abstract,not visible,0,About 6% AI-positive

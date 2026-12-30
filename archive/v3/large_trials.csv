@@ -1,0 +1,30 @@
+trial,year,nominal,unit,ai_arm,arm_basis,contact,contact_label,in_draft,read,harm_method,url
+TRICORDER (AI stethoscope),2026,1553175,registered patients,701933,paper,12725,examinations performed,0,full,none,https://spiral.imperial.ac.uk/server/api/core/bitstreams/f6d0b4fc-3186-4ab9-9e6f-30ba9e3518c5/content
+MASAI (mammography),2026,105934,women,53043,paper,53043,AI read every screen,0,full (2023 report),yes,https://www.eurekalert.org/news-releases/1114399
+LungIMPACT (chest X-ray),2026,93326,X-rays,45987,paper,45987,AI ran on every film,0,full,none,https://pmc.ncbi.nlm.nih.gov/articles/PMC13190311
+CONCERN (deterioration),2025,60893,encounters,33024,paper,33024,score visible for all,0,full,none,https://pmc.ncbi.nlm.nih.gov/articles/PMC12818231/
+ARISE (STEMI ECG),2024,43234,patients,21617,half assumed,,,0,abstract,not visible,https://ctisus.com/learning/journalclub/340633
+PULsE-AI (AF screening),2022,23745,patients,11849,paper,255,attended research clinic,0,full,none,https://pmc.ncbi.nlm.nih.gov/articles/PMC9707963
+EAGLE (Yao; low EF ECG),2021,22641,patients,11573,paper,694,AI-positive (~6%; approximate),1,abstract,not visible,https://www.nature.com/articles/s41591-021-01335-4
+GOLDEN BRIDGE II (stroke),2026,21603,patients,11054,paper,,,0,full,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC13003563/
+Manz (oncology nudges),2023,20506,patients,10253,half assumed,2261,high-risk patients (both periods),1,full,none,https://pmc.ncbi.nlm.nih.gov/articles/PMC9857721
+Huang (VTE),2023,19785,patients,9895,paper,,,1,full,none,https://bmjopenquality.bmj.com/content/12/4/e002267
+Walker (HA-VTE),2023,17427,hospitalisations,8717,paper,74,recommendations accepted,0,full,partial,https://pmc.ncbi.nlm.nih.gov/articles/PMC10576217
+Lin (ECG mortality alert),2024,15965,patients,8001,secondary source,,,1,abstract,not visible,https://pmc.ncbi.nlm.nih.gov/articles/PMC12152136
+AI-ECG cirrhosis,2026,15596,patients,8034,secondary source,1398,AI-positive (~17.4%; approximate),0,secondary,not visible,https://gi.org/journals-publications/ebgi/boateng_duong_feb2026/
+Tsai (low EF inpatients),2025,13631,patients,6840,paper,629,flagged high risk,0,full,none,https://pmc.ncbi.nlm.nih.gov/articles/PMC12147261
+Oesophageal AI endoscopy,2023,11846,patients,5934,paper,,,0,abstract,not visible,https://www.sciencedirect.com/science/article/abs/pii/S2468125323002765
+Nam (lung nodules X-ray),2023,10476,patients,5238,abstract,5238,AI ran on every film,0,abstract,not visible,https://pubmed.ncbi.nlm.nih.gov/36749213
+Keim-Malpass (CoMET),2026,10422,visits,5211,half assumed,5211,display visible for all,0,full (preprint),none,https://www.medrxiv.org/content/10.1101/2025.01.20.25320838.full.pdf
+Agweyu (LLM; Kenya),2026,9691,patients,4693,abstract,,,0,abstract,yes,https://ora.ox.ac.uk/objects/uuid:cfba1f37-9896-4ce9-9d4f-49e2120a0b26
+Dean (pneumonia),2022,6848,patients,2312,paper,1549,tool used (67%; approximate),1,full,partial,https://pmc.ncbi.nlm.nih.gov/articles/PMC9873107
+Fritz (ORACLE),2024,5071,patients,2536,paper,,,1,full,none,https://pmc.ncbi.nlm.nih.gov/articles/PMC11488162
+Hwang (emergency X-ray),2023,3576,patients,1761,paper,1761,AI ran on every film,0,full,none,https://pmc.ncbi.nlm.nih.gov/articles/PMC9971841
+Mangas-Sanjuan (colonoscopy),2023,3213,patients,1610,secondary source,1610,AI used in every procedure,0,abstract,not visible,https://pmc.ncbi.nlm.nih.gov/articles/PMC13692893
+Xu 2023 (colonoscopy),2023,3059,patients,1519,abstract,1519,AI used in every procedure,0,abstract,not visible,https://pmc.ncbi.nlm.nih.gov/articles/PMC13692893
+MADLAD (ambulance dispatch),2026,2764,patients,1479,paper,1479,ranked by AI,0,full (preprint),partial,https://www.medrxiv.org/content/10.1101/2025.09.19.25336143.full.pdf
+Xu 2021 (colonoscopy),2021,2352,patients,1177,secondary source,1177,AI used in every procedure,0,secondary,not visible,https://pmc.ncbi.nlm.nih.gov/articles/PMC13692893
+PROTEUS (stress echo),2024,2341,patients,1170,half assumed,,,0,abstract,not visible,https://discovery.ucl.ac.uk/id/eprint/10199452/
+Wan (LLM reception),2024,2164,patients,1082,half assumed,,,0,abstract,not visible,https://ctisus.com/learning/journalclub/340974
+COLO-DETECT (colonoscopy),2024,2032,patients,1015,abstract,1015,AI used in every procedure,0,abstract,yes,https://eprints.ncl.ac.uk/301001
+COLO-GENIUS (colonoscopy),2023,2015,patients,1003,abstract,1003,AI used in every procedure,0,abstract,yes,https://pesquisa.bvsalud.org/fiocruz/resource/pt/mdl-37269872

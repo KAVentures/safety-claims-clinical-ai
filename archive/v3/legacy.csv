@@ -1,0 +1,23 @@
+id,study,frame,kind,n1,url
+1,Carrasco-Hernandez 2020,A,compare,120,https://pmc.ncbi.nlm.nih.gov/articles/PMC7215523
+2,Dean 2022,A,zero,2312,https://pmc.ncbi.nlm.nih.gov/articles/PMC9873107
+3,Jayakumar 2021,A,zero,69,https://pmc.ncbi.nlm.nih.gov/articles/PMC7893500
+4,Li G 2025,A,zero,22,https://pmc.ncbi.nlm.nih.gov/articles/PMC11897676
+5,Li Y 2024,A,zero,48,https://pmc.ncbi.nlm.nih.gov/articles/PMC11651722
+6,Mathioudakis 2025,A,zero,183,https://pmc.ncbi.nlm.nih.gov/articles/PMC12560030
+7,Nayak 2023,A,zero,16,https://pmc.ncbi.nlm.nih.gov/articles/PMC10692866
+8,Sadeh-Sharvit 2023,A+B,zero,23,https://pmc.ncbi.nlm.nih.gov/articles/PMC10366966
+9,Seol 2021,A+B,zero,90,https://pmc.ncbi.nlm.nih.gov/articles/PMC8328289
+10,Gong 2020,A+B,zero,355,https://eld.bl.uk/catalog/100104536420_0x000001
+11,Nimri 2020,B,zero,54,https://link.springer.com/article/10.1038/s41591-020-1045-7
+12,Pavel 2020,B,zero,128,https://pmc.ncbi.nlm.nih.gov/articles/PMC7492960
+13,Shimabukuro 2017,B,zero,67,https://pmc.ncbi.nlm.nih.gov/articles/PMC5687546
+14,Walker HA-VTE 2023,C,zero,74,https://pmc.ncbi.nlm.nih.gov/articles/PMC10576217
+15,Agweyu (Kenya) 2026,C,compare,4693,https://ora.ox.ac.uk/objects/uuid:cfba1f37-9896-4ce9-9d4f-49e2120a0b26
+16,GOLDEN BRIDGE II 2026,C,hr,11054,https://pmc.ncbi.nlm.nih.gov/articles/PMC13003563/
+17,MASAI 2023/2026,C,compare,53043,https://gwern.net/doc/ai/nn/cnn/2023-lang.pdf
+18,CONCERN 2025,C,zero,33024,https://pmc.ncbi.nlm.nih.gov/articles/PMC12818231/
+19,PULsE-AI 2022,C,zero,255,https://pmc.ncbi.nlm.nih.gov/articles/PMC9707963
+20,COLO-DETECT 2024,C,compare,1015,https://eprints.ncl.ac.uk/301001
+21,Oesophageal AI endoscopy 2023,C,zero,5865,https://www.sciencedirect.com/science/article/abs/pii/S2468125323002765
+22,MADLAD 2026,C,zero,1479,https://www.medrxiv.org/content/10.1101/2025.09.19.25336143.full.pdf

@@ -1,0 +1,23 @@
+study,frame,statement,basis,n_ai,kind,x1,n1,x0,n0,harm_method,url
+Carrasco-Hernandez 2020,A,"participants did not experience abnormal adverse effects",drug side effects,120,compare,14,120,13,120,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC7215523
+Dean 2022,A,"without safety concerns",best case: assumes zero events,2312,zero,0,2312,,,partial,https://pmc.ncbi.nlm.nih.gov/articles/PMC9873107
+Jayakumar 2021,A,"no harms or unintended effects in either group",zero events,69,zero,0,69,,,none,https://pmc.ncbi.nlm.nih.gov/articles/PMC7893500
+Li G 2025,A,"good compliance and safety",zero exercise-related events,22,zero,0,22,,,partial,https://pmc.ncbi.nlm.nih.gov/articles/PMC11897676
+Li Y 2024,A,"No significant adverse events were observed",zero events,48,zero,0,48,,,none,https://pmc.ncbi.nlm.nih.gov/articles/PMC11651722
+Mathioudakis 2025,A,"no study-related adverse events in either group",zero events judged related,183,zero,0,183,,,none,https://pmc.ncbi.nlm.nih.gov/articles/PMC12560030
+Nayak 2023,A,"no adverse events requiring clinician intervention",zero events,16,zero,0,16,,,none,https://pmc.ncbi.nlm.nih.gov/articles/PMC10692866
+Sadeh-Sharvit 2023,A+B,"No additional adverse events were recorded",zero events in AI arm,23,zero,0,23,,,none,https://pmc.ncbi.nlm.nih.gov/articles/PMC10366966
+Seol 2021,A+B,"0 serious adverse events resulting in death or breach of confidentiality",zero serious events,90,zero,0,90,,,none,https://pmc.ncbi.nlm.nih.gov/articles/PMC8328289
+Gong 2020,A+B,"effective and safe for use during routine colonoscopy",zero events,355,zero,0,355,,,not visible,https://eld.bl.uk/catalog/100104536420_0x000001
+Nimri 2020,B,"as effective and safe as those guided by physicians",zero severe events in AI arm,54,zero,0,54,,,not visible,https://link.springer.com/article/10.1038/s41591-020-1045-7
+Pavel 2020,B,"is safe and able to accurately detect neonatal seizures",best case: assumes zero events,128,zero,0,128,,,none,https://pmc.ncbi.nlm.nih.gov/articles/PMC7492960
+Shimabukuro 2017,B,"No adverse events were reported during this trial",zero events,67,zero,0,67,,,none,https://pmc.ncbi.nlm.nih.gov/articles/PMC5687546
+Walker HA-VTE 2023,C,"did not demonstrate an increased risk of bleeding",zero major bleeds in the 74 monitored,8717,zero,0,74,,,partial,https://pmc.ncbi.nlm.nih.gov/articles/PMC10576217
+Agweyu (Kenya) 2026,C,"independent review of the adverse events did not identify a safety signal",death or hospitalisation at 14 days,4693,compare,14,4693,17,4654,yes,https://ora.ox.ac.uk/objects/uuid:cfba1f37-9896-4ce9-9d4f-49e2120a0b26
+GOLDEN BRIDGE II 2026,C,"These findings also showed the safety of the stroke CDSS",moderate/severe bleeding at 3 months; cluster-adjusted HR 0.89 (0.44-1.79),11054,hr,32,11054,32,10549,yes,https://pmc.ncbi.nlm.nih.gov/articles/PMC13003563/
+MASAI 2023/2026,C,"AI-supported mammography screening can be considered safe",interval cancer at 2 years (2026 report),53043,compare,82,53043,93,52872,yes,https://gwern.net/doc/ai/nn/cnn/2023-lang.pdf
+CONCERN 2025,C,"No adverse events were reported",zero events reported,33024,zero,0,33024,,,none,https://pmc.ncbi.nlm.nih.gov/articles/PMC12818231/
+PULsE-AI 2022,C,"No adverse events relating to the trial intervention were reported",zero events; 255 attended the research clinic,11849,zero,0,255,,,none,https://pmc.ncbi.nlm.nih.gov/articles/PMC9707963
+COLO-DETECT 2024,C,"no adverse events in the CADe-assisted colonoscopy group were deemed to be related to GI Genius use",serious adverse events,1015,compare,4,1015,6,1017,yes,https://eprints.ncl.ac.uk/301001
+Oesophageal AI endoscopy 2023,C,"No serious adverse events were reported by patients in either group",zero serious events,5934,zero,0,5865,,,not visible,https://www.sciencedirect.com/science/article/abs/pii/S2468125323002765
+MADLAD 2026,C,"none were identified",zero incidents,1479,zero,0,1479,,,partial,https://www.medrxiv.org/content/10.1101/2025.09.19.25336143.full.pdf

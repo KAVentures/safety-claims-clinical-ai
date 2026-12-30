@@ -1,0 +1,9 @@
+wilhelm_ref,lead,excerpt_id,intervention_n,basis,endpoint_observed,limitation,source,chance_at_001
+38,Gong,10,355,allocated,No adverse events reported,Monitoring duration and completeness unresolved,https://pubmed.ncbi.nlm.nih.gov/31981518/,0.29895108705230544
+40,Huang,,9895,allocated,Hospital-associated venous thromboembolism,Bleeding risk stratification cannot supply a count of bleeding events,https://pubmed.ncbi.nlm.nih.gov/37832969/,0.9999498228493293
+43,Nimri,11,54,allocated,Zero severe diabetes events in AI vs three events in control,Event count does not establish number of affected controls,https://pubmed.ncbi.nlm.nih.gov/32908282/,0.05259349088585896
+45,Pavel,12,132,allocated,Inappropriate treatment among neonates with seizures,128 analysed in AI arm and only 32 with seizures,https://pubmed.ncbi.nlm.nih.gov/32861271/,0.12371688010307191
+47,Sadeh-Sharvit,8,23,allocated,One usual-care hospitalization then no additional events,No evidence here of complete capture,https://www.jmir.org/2023/1/e46781/,0.022748762178548265
+49,Seol,9,90,allocated,No serious events involving death or confidentiality breach,Definition excludes other possible harms,https://doi.org/10.1371/journal.pone.0255261,0.08610996814404803
+50,Shimabukuro,13,67,analysed,No adverse events reported,Do not confuse with in-hospital mortality,https://pmc.ncbi.nlm.nih.gov/articles/PMC5687546/,0.06483614807871552
+52,Wijnberge,,34,allocated,Zero serious events resulting in death vs two in control,60 of 68 completed overall and fatal events are a subset,https://pubmed.ncbi.nlm.nih.gov/32065827/,0.033444937900916516

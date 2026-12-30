@@ -1,0 +1,23 @@
+study,v2_kind,method_code,v2_upper_per_1000,hypothetical_zero,detection_fraction_needed_at_1_per_1000_if_zero,review_task
+CONCERN 2025,zero,none,0.09,False,0.09070967782658274,"Encounters, not unique patients. Verify reporting mechanism, clustering and repeat visits."
+MASAI 2023/2026,compare,yes,0.2,False,,2023 quote uses screen detection. Separate 2026 interval cancer analysis.
+Oesophageal AI endoscopy 2023,zero,not visible,0.51,False,0.5106508647572022,Tandem AI-first vs routine-first. Verify safety follow-up for both sequences.
+Dean 2022,zero,partial,1.29,True,1.2948928540377962,Hypothetical zero. Extract actual readmission and mortality results by setting.
+Agweyu (Kenya) 2026,compare,yes,1.35,False,,Cluster randomisation. Obtain adjusted endpoint estimate and missing outcome counts.
+GOLDEN BRIDGE II 2026,hr,yes,1.83,False,,Keep adjusted HR scale. Do not treat HR conversion as a risk difference CI.
+MADLAD 2026,zero,partial,2.02,False,2.023462052121759,Retrieve antecedent and definition of incidents.
+COLO-DETECT 2024,compare,yes,3.63,False,,Device attribution differs from all serious events. Verify events vs people.
+Gong 2020,zero,not visible,8.4,False,8.403176723952557,Obtain full monitoring protocol.
+PULsE-AI 2022,zero,none,11.68,False,11.679231744630139,Attendees are one selected stage. Specify harm opportunity before denominator.
+Mathioudakis 2025,zero,none,16.24,False,16.236859435101227,Separate attribution from incidence. Check adverse event supplement.
+Pavel 2020,zero,none,23.13,True,23.13240525174675,Hypothetical zero. Use reported inappropriate medication comparison among neonates with seizures separately.
+Seol 2021,zero,none,32.74,False,32.73803383353458,Keep death or confidentiality limitation in endpoint label.
+Walker HA-VTE 2023,zero,partial,39.67,False,39.67438387031346,74 accepted recommendations. Three minor bleeds. Do not extrapolate major bleeding bound.
+Jayakumar 2021,zero,none,42.49,False,42.4874105485937,Verify active vs spontaneous collection.
+Shimabukuro 2017,zero,none,43.73,False,43.72755478188946,Check collection procedure and window.
+Nimri 2020,zero,not visible,53.97,False,53.96576709737628,Severe diabetes events only. Preserve comparator.
+Li Y 2024,zero,none,60.5,False,60.50340934889431,Clarify meaning of significant.
+Carrasco-Hernandez 2020,compare,yes,76.9,False,,Drug reactions only. Verify people vs events.
+Sadeh-Sharvit 2023,zero,none,122.12,False,122.12338890652306,Clarify additional events and attribution.
+Li G 2025,zero,partial,127.31,False,127.30543165483874,Exercise-specific events. Check losses.
+Nayak 2023,zero,none,170.75,False,170.74972298248093,Restrict to clinician intervention criterion.
