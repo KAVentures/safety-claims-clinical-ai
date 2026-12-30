@@ -15,3 +15,6 @@ PMC12579342 intervention not AI
 PMC7353748 protocol only
 PMC12283417 methods not visible
 PMC9873107 cluster order not randomised (stepped-wedge, assigned by design)
+PMC10115627 randomised previously acquired echocardiograms, no patients in the trial
+PMC6419998 randomised clinicians, measured orders only
+PMC11811869 randomised departments, measured imaging requests only

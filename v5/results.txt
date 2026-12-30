@@ -1,27 +1,27 @@
 ALL TRIALS
-  method clear: AI 25/151 (16.6%), non-AI 24/108 (22.2%), diff -5.7 pts (95% CI -15.8 to 3.9), P=0.264
-  method clear or partial: AI 46/151 (30.5%), non-AI 37/108 (34.3%), diff -3.8 pts (95% CI -15.3 to 7.5), P=0.589
-  results by group: AI 28/151 (18.5%), non-AI 24/108 (22.2%), diff -3.7 pts (95% CI -13.9 to 6.1), P=0.530
-  reassuring: AI 46/151 (30.5%), non-AI 34/108 (31.5%), diff -1.0 pts (95% CI -12.5 to 10.1), P=0.892
-  reassuring, method not clear: AI 30/151 (19.9%), non-AI 22/108 (20.4%), diff -0.5 pts (95% CI -10.7 to 9.1), P=1.000
-  reassuring, no method: AI 18/151 (11.9%), non-AI 16/108 (14.8%), diff -2.9 pts (95% CI -11.9 to 5.3), P=0.576
-  power limit: AI 2/151 (1.3%), non-AI 1/108 (0.9%), diff 0.4 pts (95% CI -3.8 to 3.9), P=1.000
+  method clear: AI 25/150 (16.7%), non-AI 24/106 (22.6%), diff -6.0 pts (95% CI -16.2 to 3.7), P=0.260
+  method clear or partial: AI 47/150 (31.3%), non-AI 36/106 (34.0%), diff -2.6 pts (95% CI -14.3 to 8.8), P=0.686
+  results by group: AI 28/150 (18.7%), non-AI 24/106 (22.6%), diff -4.0 pts (95% CI -14.3 to 5.9), P=0.436
+  reassuring: AI 46/150 (30.7%), non-AI 33/106 (31.1%), diff -0.5 pts (95% CI -12.0 to 10.7), P=1.000
+  reassuring, method not clear: AI 30/150 (20.0%), non-AI 21/106 (19.8%), diff 0.2 pts (95% CI -10.1 to 9.8), P=1.000
+  reassuring, no method: AI 17/150 (11.3%), non-AI 16/106 (15.1%), diff -3.8 pts (95% CI -12.8 to 4.5), P=0.450
+  power limit: AI 2/150 (1.3%), non-AI 1/106 (0.9%), diff 0.4 pts (95% CI -3.9 to 3.9), P=1.000
 DOMAIN digital
   method clear: AI 14/94 (14.9%), non-AI 13/63 (20.6%), diff -5.7 pts (95% CI -18.7 to 6.1), P=0.392
-  method clear or partial: AI 19/94 (20.2%), non-AI 16/63 (25.4%), diff -5.2 pts (95% CI -19.0 to 7.8), P=0.558
+  method clear or partial: AI 20/94 (21.3%), non-AI 16/63 (25.4%), diff -4.1 pts (95% CI -18.0 to 8.9), P=0.566
   results by group: AI 7/94 (7.4%), non-AI 10/63 (15.9%), diff -8.4 pts (95% CI -20.0 to 1.6), P=0.118
   reassuring: AI 24/94 (25.5%), non-AI 17/63 (27.0%), diff -1.5 pts (95% CI -15.8 to 12.0), P=0.855
   reassuring, method not clear: AI 15/94 (16.0%), non-AI 12/63 (19.0%), diff -3.1 pts (95% CI -16.0 to 8.6), P=0.669
-  reassuring, no method: AI 11/94 (11.7%), non-AI 11/63 (17.5%), diff -5.8 pts (95% CI -18.0 to 5.2), P=0.352
+  reassuring, no method: AI 10/94 (10.6%), non-AI 11/63 (17.5%), diff -6.8 pts (95% CI -19.0 to 4.0), P=0.239
   power limit: AI 0/94 (0.0%), non-AI 0/63 (0.0%), diff 0.0 pts (95% CI -5.7 to 3.9), P=1.000
 DOMAIN clinical
-  method clear: AI 5/39 (12.8%), non-AI 7/32 (21.9%), diff -9.1 pts (95% CI -27.4 to 8.6), P=0.354
-  method clear or partial: AI 17/39 (43.6%), non-AI 14/32 (43.8%), diff -0.2 pts (95% CI -22.3 to 21.8), P=1.000
-  results by group: AI 14/39 (35.9%), non-AI 9/32 (28.1%), diff 7.8 pts (95% CI -13.9 to 27.9), P=0.612
-  reassuring: AI 13/39 (33.3%), non-AI 7/32 (21.9%), diff 11.5 pts (95% CI -9.7 to 30.5), P=0.306
-  reassuring, method not clear: AI 9/39 (23.1%), non-AI 4/32 (12.5%), diff 10.6 pts (95% CI -8.2 to 27.6), P=0.358
-  reassuring, no method: AI 5/39 (12.8%), non-AI 1/32 (3.1%), diff 9.7 pts (95% CI -4.8 to 23.8), P=0.213
-  power limit: AI 2/39 (5.1%), non-AI 1/32 (3.1%), diff 2.0 pts (95% CI -11.2 to 14.0), P=1.000
+  method clear: AI 5/38 (13.2%), non-AI 7/30 (23.3%), diff -10.2 pts (95% CI -29.3 to 8.1), P=0.344
+  method clear or partial: AI 17/38 (44.7%), non-AI 13/30 (43.3%), diff 1.4 pts (95% CI -21.4 to 23.7), P=1.000
+  results by group: AI 14/38 (36.8%), non-AI 9/30 (30.0%), diff 6.8 pts (95% CI -15.5 to 27.6), P=0.613
+  reassuring: AI 13/38 (34.2%), non-AI 6/30 (20.0%), diff 14.2 pts (95% CI -7.4 to 33.3), P=0.277
+  reassuring, method not clear: AI 9/38 (23.7%), non-AI 3/30 (10.0%), diff 13.7 pts (95% CI -5.2 to 30.5), P=0.204
+  reassuring, no method: AI 5/38 (13.2%), non-AI 1/30 (3.3%), diff 9.8 pts (95% CI -5.4 to 24.3), P=0.218
+  power limit: AI 2/38 (5.3%), non-AI 1/30 (3.3%), diff 1.9 pts (95% CI -11.9 to 14.3), P=1.000
 DOMAIN endoscopy
   method clear: AI 6/18 (33.3%), non-AI 4/13 (30.8%), diff 2.6 pts (95% CI -29.3 to 31.8), P=1.000
   method clear or partial: AI 10/18 (55.6%), non-AI 7/13 (53.8%), diff 1.7 pts (95% CI -30.0 to 33.4), P=1.000
@@ -31,43 +31,43 @@ DOMAIN endoscopy
   reassuring, no method: AI 2/18 (11.1%), non-AI 4/13 (30.8%), diff -19.7 pts (95% CI -47.7 to 8.6), P=0.208
   power limit: AI 0/18 (0.0%), non-AI 0/13 (0.0%), diff 0.0 pts (95% CI -22.8 to 17.6), P=1.000
 EXCLUDING RULE-BASED AI
-  method clear: AI 22/131 (16.8%), non-AI 24/108 (22.2%), diff -5.4 pts (95% CI -15.7 to 4.6), P=0.325
-  method clear or partial: AI 42/131 (32.1%), non-AI 37/108 (34.3%), diff -2.2 pts (95% CI -14.1 to 9.6), P=0.783
-  results by group: AI 25/131 (19.1%), non-AI 24/108 (22.2%), diff -3.1 pts (95% CI -13.6 to 7.0), P=0.630
-  reassuring: AI 42/131 (32.1%), non-AI 34/108 (31.5%), diff 0.6 pts (95% CI -11.3 to 12.2), P=1.000
-  reassuring, method not clear: AI 28/131 (21.4%), non-AI 22/108 (20.4%), diff 1.0 pts (95% CI -9.5 to 11.2), P=0.874
-  reassuring, no method: AI 17/131 (13.0%), non-AI 16/108 (14.8%), diff -1.8 pts (95% CI -11.0 to 6.9), P=0.710
-  power limit: AI 2/131 (1.5%), non-AI 1/108 (0.9%), diff 0.6 pts (95% CI -3.7 to 4.5), P=1.000
+  method clear: AI 22/129 (17.1%), non-AI 24/106 (22.6%), diff -5.6 pts (95% CI -16.0 to 4.6), P=0.323
+  method clear or partial: AI 43/129 (33.3%), non-AI 36/106 (34.0%), diff -0.6 pts (95% CI -12.7 to 11.3), P=1.000
+  results by group: AI 25/129 (19.4%), non-AI 24/106 (22.6%), diff -3.3 pts (95% CI -13.9 to 7.1), P=0.629
+  reassuring: AI 42/129 (32.6%), non-AI 33/106 (31.1%), diff 1.4 pts (95% CI -10.5 to 13.1), P=0.888
+  reassuring, method not clear: AI 28/129 (21.7%), non-AI 21/106 (19.8%), diff 1.9 pts (95% CI -8.7 to 12.1), P=0.749
+  reassuring, no method: AI 16/129 (12.4%), non-AI 16/106 (15.1%), diff -2.7 pts (95% CI -12.0 to 6.1), P=0.571
+  power limit: AI 2/129 (1.6%), non-AI 1/106 (0.9%), diff 0.6 pts (95% CI -3.7 to 4.6), P=1.000
 ONLY ml/llm AI
-  method clear: AI 18/106 (17.0%), non-AI 24/108 (22.2%), diff -5.2 pts (95% CI -15.8 to 5.5), P=0.391
-  method clear or partial: AI 36/106 (34.0%), non-AI 37/108 (34.3%), diff -0.3 pts (95% CI -12.8 to 12.3), P=1.000
-  results by group: AI 22/106 (20.8%), non-AI 24/108 (22.2%), diff -1.5 pts (95% CI -12.4 to 9.6), P=0.868
-  reassuring: AI 37/106 (34.9%), non-AI 34/108 (31.5%), diff 3.4 pts (95% CI -9.1 to 15.8), P=0.664
-  reassuring, method not clear: AI 25/106 (23.6%), non-AI 22/108 (20.4%), diff 3.2 pts (95% CI -7.9 to 14.3), P=0.622
-  reassuring, no method: AI 15/106 (14.2%), non-AI 16/108 (14.8%), diff -0.7 pts (95% CI -10.2 to 8.9), P=1.000
-  power limit: AI 2/106 (1.9%), non-AI 1/108 (0.9%), diff 1.0 pts (95% CI -3.4 to 5.8), P=0.620
+  method clear: AI 18/104 (17.3%), non-AI 24/106 (22.6%), diff -5.3 pts (95% CI -16.1 to 5.6), P=0.390
+  method clear or partial: AI 37/104 (35.6%), non-AI 36/106 (34.0%), diff 1.6 pts (95% CI -11.1 to 14.3), P=0.885
+  results by group: AI 22/104 (21.2%), non-AI 24/106 (22.6%), diff -1.5 pts (95% CI -12.6 to 9.7), P=0.868
+  reassuring: AI 37/104 (35.6%), non-AI 33/106 (31.1%), diff 4.4 pts (95% CI -8.2 to 16.9), P=0.559
+  reassuring, method not clear: AI 25/104 (24.0%), non-AI 21/106 (19.8%), diff 4.2 pts (95% CI -7.0 to 15.3), P=0.507
+  reassuring, no method: AI 14/104 (13.5%), non-AI 16/106 (15.1%), diff -1.6 pts (95% CI -11.2 to 8.0), P=0.844
+  power limit: AI 2/104 (1.9%), non-AI 1/106 (0.9%), diff 1.0 pts (95% CI -3.5 to 5.9), P=0.620
 ONLY TRIALS READ TWICE (includes every trial with a positive code, so not a random subset)
-  method clear: AI 25/104 (24.0%), non-AI 24/62 (38.7%), diff -14.7 pts (95% CI -29.0 to -0.3), P=0.054
-  method clear or partial: AI 46/104 (44.2%), non-AI 37/62 (59.7%), diff -15.4 pts (95% CI -30.0 to 0.2), P=0.077
-  results by group: AI 28/104 (26.9%), non-AI 24/62 (38.7%), diff -11.8 pts (95% CI -26.4 to 2.7), P=0.123
-  reassuring: AI 46/104 (44.2%), non-AI 34/62 (54.8%), diff -10.6 pts (95% CI -25.5 to 5.0), P=0.202
-  reassuring, method not clear: AI 30/104 (28.8%), non-AI 22/62 (35.5%), diff -6.6 pts (95% CI -21.3 to 7.6), P=0.391
-  reassuring, no method: AI 18/104 (17.3%), non-AI 16/62 (25.8%), diff -8.5 pts (95% CI -22.0 to 4.0), P=0.233
-  power limit: AI 2/104 (1.9%), non-AI 1/62 (1.6%), diff 0.3 pts (95% CI -6.8 to 5.3), P=1.000
+  method clear: AI 25/104 (24.0%), non-AI 24/61 (39.3%), diff -15.3 pts (95% CI -29.8 to -0.9), P=0.052
+  method clear or partial: AI 47/104 (45.2%), non-AI 36/61 (59.0%), diff -13.8 pts (95% CI -28.5 to 1.9), P=0.107
+  results by group: AI 28/104 (26.9%), non-AI 24/61 (39.3%), diff -12.4 pts (95% CI -27.1 to 2.2), P=0.119
+  reassuring: AI 46/104 (44.2%), non-AI 33/61 (54.1%), diff -9.9 pts (95% CI -24.9 to 5.8), P=0.259
+  reassuring, method not clear: AI 30/104 (28.8%), non-AI 21/61 (34.4%), diff -5.6 pts (95% CI -20.4 to 8.6), P=0.488
+  reassuring, no method: AI 17/104 (16.3%), non-AI 16/61 (26.2%), diff -9.9 pts (95% CI -23.4 to 2.6), P=0.158
+  power limit: AI 2/104 (1.9%), non-AI 1/61 (1.6%), diff 0.3 pts (95% CI -6.9 to 5.3), P=1.000
 MANTEL-HAENSZEL RISK DIFFERENCE ACROSS DOMAINS
-  method clear: -5.7 pts (95% CI -15.4 to 4.1)
-  method clear or partial: -3.0 pts (95% CI -14.2 to 8.3)
-  results by group: -2.8 pts (95% CI -12.5 to 6.8)
-  reassuring: -0.9 pts (95% CI -11.8 to 10.0)
-  reassuring, method not clear: -0.4 pts (95% CI -10.2 to 9.3)
-  reassuring, no method: -3.1 pts (95% CI -11.5 to 5.3)
-OVERALL 259 methods yes 49 methods partial 34 methods no 176 | reassuring 80 yes 28 partial 18 no 34
+  method clear: -5.9 pts (95% CI -15.8 to 3.9)
+  method clear or partial: -1.9 pts (95% CI -13.2 to 9.4)
+  results by group: -3.2 pts (95% CI -13.0 to 6.5)
+  reassuring: -0.3 pts (95% CI -11.3 to 10.7)
+  reassuring, method not clear: 0.3 pts (95% CI -9.5 to 10.0)
+  reassuring, no method: -3.9 pts (95% CI -12.3 to 4.5)
+OVERALL 256 methods yes 49 methods partial 34 methods no 173 | reassuring 79 yes 28 partial 18 no 33
   results by group when method=yes: 25/49 (51.0%, 37.5 to 64.4)
   results by group when method=partial: 16/34 (47.1%, 31.5 to 63.3)
-  results by group when method=no: 11/176 (6.2%, 3.5 to 10.8)
-  neither method nor any harm result or statement: ('AI', 86) ('Control', 52)
+  results by group when method=no: 11/173 (6.4%, 3.6 to 11.0)
+  neither method nor any harm result or statement: ('AI', 85) ('Control', 51)
   power_limit yes: ['PMC12752006', 'PMC13385896', 'PMC7267848'] unknown: ['PMC10337336', 'PMC12079066', 'PMC12579301', 'PMC10553342']
-  AI type ml 86 method clear 14 reassuring 27
-  AI type llm 20 method clear 4 reassuring 10
-  AI type rule 20 method clear 3 reassuring 4
+  AI type ml 85 method clear 14 reassuring 27
+  AI type llm 19 method clear 4 reassuring 10
+  AI type rule 21 method clear 3 reassuring 4
   AI type unclear 25 method clear 4 reassuring 5

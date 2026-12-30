@@ -92,7 +92,7 @@ PMC8391753,https://pmc.ncbi.nlm.nih.gov/articles/PMC8391753/,Tess Argentina 2021
 PMC10695084,https://pmc.ncbi.nlm.nih.gov/articles/PMC10695084/,Dr AI back pain 2023,AI,ml,digital,no,no,no,no,,yes
 PMC12618418,https://pmc.ncbi.nlm.nih.gov/articles/PMC12618418/,YOLO polyp detection 2025,AI,ml,endoscopy,partial,yes,yes,no,Adverse events including bleeding and perforation did not occur in either colonoscopy group,yes
 PMC7677021,https://pmc.ncbi.nlm.nih.gov/articles/PMC7677021/,My Diabetes Coach 2020,AI,unclear,digital,no,no,no,no,,no
-PMC12848485,https://pmc.ncbi.nlm.nih.gov/articles/PMC12848485/,Hypertension telerehabilitation 2026,AI,ml,digital,no,no,yes,no,no serious adverse events related to the AI-assisted telerehabilitation intervention,yes
+PMC12848485,https://pmc.ncbi.nlm.nih.gov/articles/PMC12848485/,Hypertension telerehabilitation 2026,AI,ml,digital,partial,no,yes,no,no serious adverse events related to the AI-assisted telerehabilitation intervention,yes
 PMC9754978,https://pmc.ncbi.nlm.nih.gov/articles/PMC9754978/,Diabetic retinopathy Rwanda 2022,AI,ml,clinical,no,no,no,no,,no
 PMC11038826,https://pmc.ncbi.nlm.nih.gov/articles/PMC11038826/,Linked-color CADe 2024,AI,ml,endoscopy,no,yes,no,no,,yes
 PMC11950923,https://pmc.ncbi.nlm.nih.gov/articles/PMC11950923/,ESA dosing hemodialysis 2025,AI,ml,clinical,partial,yes,no,no,,yes
@@ -143,7 +143,7 @@ PMC10337468,https://pmc.ncbi.nlm.nih.gov/articles/PMC10337468/,Topity body image
 PMC12136242,https://pmc.ncbi.nlm.nih.gov/articles/PMC12136242/,CAD EYE trainees 2023,AI,ml,endoscopy,yes,no,no,no,,yes
 PMC8660785,https://pmc.ncbi.nlm.nih.gov/articles/PMC8660785/,MyCoach SmartText 2021,AI,ml,digital,partial,no,yes,no,There were no adverse events during the intervention period,yes
 PMC6510889,https://pmc.ncbi.nlm.nih.gov/articles/PMC6510889/,CC-Cruiser 2019,AI,ml,clinical,no,no,no,no,,no
-PMC11303891,https://pmc.ncbi.nlm.nih.gov/articles/PMC11303891/,QuitBot 2024,AI,llm,digital,no,no,no,no,,no
+PMC11303891,https://pmc.ncbi.nlm.nih.gov/articles/PMC11303891/,QuitBot 2024,AI,rule,digital,no,no,no,no,,yes
 PMC10413073,https://pmc.ncbi.nlm.nih.gov/articles/PMC10413073/,Stressbot 2023,AI,rule,digital,no,no,no,no,,no
 PMC10993129,https://pmc.ncbi.nlm.nih.gov/articles/PMC10993129/,Fido CBT chatbot 2024,AI,ml,digital,no,no,no,no,,no
 PMC7165314,https://pmc.ncbi.nlm.nih.gov/articles/PMC7165314/,SELMA pain chatbot 2020,AI,rule,digital,no,no,no,no,,no
@@ -190,7 +190,6 @@ PMC10077642,https://pmc.ncbi.nlm.nih.gov/articles/PMC10077642/,ChemoFreeBot 2023
 PMC11405258,https://pmc.ncbi.nlm.nih.gov/articles/PMC11405258/,ScreenTrustMRI 2024,AI,ml,clinical,partial,no,no,no,,yes
 PMC10557965,https://pmc.ncbi.nlm.nih.gov/articles/PMC10557965/,AI-augmented insulin delivery 2023,AI,ml,clinical,no,no,yes,no,There were no serious adverse events,yes
 PMC10870789,https://pmc.ncbi.nlm.nih.gov/articles/PMC10870789/,AI-aided colonoscopy practice 2024,AI,unclear,endoscopy,yes,yes,yes,no,There were no immediate adverse events in either the AI-C or CC group,yes
-PMC10115627,https://pmc.ncbi.nlm.nih.gov/articles/PMC10115627/,AI cardiac function assessment 2023,AI,ml,clinical,no,no,no,no,,yes
 PMC11208490,https://pmc.ncbi.nlm.nih.gov/articles/PMC11208490/,AI muscle ultrasound ICU 2024,AI,unclear,clinical,no,no,no,no,,yes
 PMC7685924,https://pmc.ncbi.nlm.nih.gov/articles/PMC7685924/,Paediatric bowel prep app,Control,,digital,no,no,no,no,,no
 PMC13047332,https://pmc.ncbi.nlm.nih.gov/articles/PMC13047332/,Colonic decompression,Control,,endoscopy,partial,yes,yes,no,"No major procedure-related complications, such as bleeding or perforation, were observed in either group",yes
@@ -253,8 +252,6 @@ PMC8686234,https://pmc.ncbi.nlm.nih.gov/articles/PMC8686234/,HIV follow-up suppo
 PMC10247532,https://pmc.ncbi.nlm.nih.gov/articles/PMC10247532/,Pneumonia antibiotic support,Control,,clinical,partial,yes,no,no,,yes
 PMC6658854,https://pmc.ncbi.nlm.nih.gov/articles/PMC6658854/,Cardiovascular risk support,Control,,clinical,partial,no,no,no,,yes
 PMC9532364,https://pmc.ncbi.nlm.nih.gov/articles/PMC9532364/,Chemoprevention decision support,Control,,clinical,no,no,no,no,,no
-PMC6419998,https://pmc.ncbi.nlm.nih.gov/articles/PMC6419998/,High-cost imaging support,Control,,clinical,no,no,no,no,,no
-PMC11811869,https://pmc.ncbi.nlm.nih.gov/articles/PMC11811869/,Imaging request support,Control,,clinical,partial,no,yes,no,No safety issues arose for which the data and safety monitoring board had to be consulted,yes
 PMC6343239,https://pmc.ncbi.nlm.nih.gov/articles/PMC6343239/,E-STOPS tobacco support,Control,,clinical,no,no,no,no,,no
 PMC7368373,https://pmc.ncbi.nlm.nih.gov/articles/PMC7368373/,ARIES antimicrobial support,Control,,clinical,partial,yes,no,no,,yes
 PMC10364907,https://pmc.ncbi.nlm.nih.gov/articles/PMC10364907/,Age Gap breast cancer support,Control,,clinical,no,yes,no,no,,yes

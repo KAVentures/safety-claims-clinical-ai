@@ -2,6 +2,9 @@ pmcid,field,old,new,reason
 PMC13007977,row,included,excluded,sub-analysis of a trial already included (PMC11589799)
 PMC9886135,row,included,excluded,describes itself as reporting secondary analyses
 PMC9873107,row,included,excluded,cluster order was not randomised; found by the second coder and confirmed in the paper
+PMC10115627,row,included,excluded,"randomised previously acquired echocardiograms, no patients in the trial; found by the second coder and confirmed in the paper"
+PMC6419998,row,included,excluded,"randomised clinicians and measured orders only, no patient outcomes; found by the second coder and confirmed in the paper"
+PMC11811869,row,included,excluded,"randomised departments and measured imaging requests only, no patient outcomes; found by the second coder and confirmed in the paper"
 PMC11171710,row,included,excluded,patients were not randomised between AI and comparison
 PMC10918504,methods,no,partial,second reading: adverse outcomes listed as an outcome
 PMC12003177,methods,partial,yes,second reading: safety events defined and reviewed
@@ -10,7 +13,6 @@ PMC12831264,methods,yes,partial,second reading: listed as outcome only
 PMC8660785,methods,no,partial,second reading: safety monitoring mentioned
 PMC11405258,methods,no,partial,"safety committee, officer or data monitoring coded partial everywhere it was found"
 PMC9009937,methods,no,partial,"safety committee, officer or data monitoring coded partial everywhere it was found"
-PMC11811869,methods,no,partial,"safety committee, officer or data monitoring coded partial everywhere it was found"
 PMC10784572,methods,no,partial,"safety committee, officer or data monitoring coded partial everywhere it was found"
 PMC12783782,reassuring,yes,no,second reading: statement appears in abstract only
 PMC12783782,quote,No adverse events related to the intervention occurred,,statement appears in abstract only
@@ -25,6 +27,7 @@ PMC11718557,methods,no,partial,"safety committee, officer or data monitoring cod
 PMC7368373,methods,no,partial,second reading: diarrhoea listed as outcome only
 PMC12059970,methods,partial,yes,checked after reader comparison: glucose events tabulated from scheduled measurements
 PMC11485252,methods,no,partial,checked after reader comparison: deaths and adverse outcomes listed as outcomes only
+PMC12848485,methods,no,partial,checked after reader comparison: safety assessments mentioned with no further detail
 PMC12752006,methods,no,partial,checked after reader comparison: complications listed as an endpoint
 PMC10557965,quote,No adverse events occurred,There were no serious adverse events,quote replaced with wording confirmed in main text
 PMC11651722,quote,No significant adverse events were observed,No study-related adverse events were observed in the trial,quote replaced with wording confirmed in main text
@@ -39,6 +42,7 @@ PMC5478797,ai_type,ml,rule,AI type taken from the paper on re-reading
 PMC12138310,ai_type,unclear,rule,AI type taken from the paper on re-reading
 PMC10692866,ai_type,ml,rule,AI type taken from the paper on re-reading
 PMC6084875,ai_type,unclear,rule,AI type taken from the paper on re-reading
+PMC11303891,ai_type,llm,rule,AI type taken from the paper on re-reading
 PMC8501409,ai_type,ml,unclear,AI type taken from the paper on re-reading
 PMC10727482,ai_type,ml,unclear,AI type taken from the paper on re-reading
 PMC9152720,ai_type,ml,unclear,AI type taken from the paper on re-reading

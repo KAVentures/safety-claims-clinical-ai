@@ -1,261 +1,261 @@
 form_row,pmcid,methods,by_arm,reassuring,quote,power_limit,eligible,uses_ai,notes
-1,PMC13762686,no,no,no,,no,yes,yes,AI draft. Safety scores concern chatbot responses.
-2,PMC10366966,no,yes,no,,no,yes,yes,AI draft. One hospitalization in usual care. No further events reported.
-3,PMC10784572,partial,yes,yes,There were no adverse events during the study visits or fundus photography.,no,yes,yes,AI draft.
-4,PMC13270165,yes,no,no,,no,yes,no,AI draft. Only high-grade toxicities quantified by arm.
-5,PMC12138310,no,no,no,,no,yes,no,AI draft. Discussion stresses the importance of showing no events. Verify whether intended as a trial finding.
-6,PMC12510439,yes,no,yes,No intervention-related serious adverse events were reported.,no,yes,unsure,AI draft. Limited reassurance. Check scope of reported events.
-7,PMC8390722,no,no,no,,no,yes,no,AI draft.
-8,PMC12579301,no,no,no,,no,yes,no,AI draft.
-9,PMC9194662,no,no,no,,no,yes,no,AI draft.
-10,PMC9650572,yes,no,no,,no,yes,no,AI draft.
-11,PMC10300712,yes,no,no,,no,yes,yes,AI draft. One hospitalization reported. Other arms lack explicit counts.
-12,PMC9379743,yes,no,no,,no,yes,no,AI draft.
-13,PMC13671679,yes,no,yes,The tool was safe,no,unsure,no,AI draft. Check cluster eligibility. Clinicians reported risks to patients.
-14,PMC8561405,yes,no,no,,no,yes,yes,AI draft. Similar side effects reported without arm counts.
-15,PMC11488162,no,no,no,,no,yes,yes,AI draft. Surgical patients enrolled. Primary endpoint concerns clinician predictions.
-16,PMC10131636,no,no,no,,no,yes,no,AI draft.
-17,PMC11766411,partial,yes,yes,No adverse events were recorded,no,yes,yes,AI draft.
-18,PMC10337468,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-19,PMC11811869,no,no,no,,no,unsure,no,AI draft. Departments randomized. Check eligibility of imaging requests.
-20,PMC12088618,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-21,PMC9009937,no,no,no,,no,yes,no,AI draft.
-22,PMC12059970,yes,yes,no,,no,yes,yes,AI draft.
-23,PMC11662253,yes,no,no,,no,yes,no,AI draft.
-24,PMC12909003,no,no,no,,no,yes,yes,AI draft.
-25,PMC8056293,no,yes,no,,no,yes,no,AI draft.
-26,PMC11303907,no,no,no,,no,yes,yes,AI draft.
-27,PMC7078808,yes,yes,no,,no,yes,yes,AI draft. Main text gives 33 versus 30 events.
-28,PMC7267999,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-29,PMC12121543,yes,no,no,,no,yes,yes,AI draft.
-30,PMC6419998,no,no,no,,no,unsure,no,AI draft. Clinicians randomized. Ordering behavior was the outcome.
-31,PMC5849292,yes,yes,no,,no,yes,no,AI draft.
-32,PMC11840361,partial,yes,yes,No adverse events nor serious adverse events were reported.,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-33,PMC9971841,no,no,no,,no,yes,yes,AI draft.
-34,PMC11780296,no,no,no,,no,yes,no,AI draft.
-35,PMC11036548,no,no,no,,no,yes,no,AI draft.
-36,PMC12238029,partial,no,yes,No adverse events related to the preoperative consultation occurred in any group,no,yes,yes,AI draft. Check whether consultation errors qualify as patient harms.
-37,PMC13047332,no,no,yes,"No major procedure-related complications, such as bleeding or perforation, were observed in either group",no,yes,no,AI draft. Limited reassurance. Check scope of reported events.
-38,PMC12852673,yes,yes,no,,no,yes,yes,AI draft.
-39,PMC7551118,no,yes,yes,No harms or unintended effects occurred during the study.,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-40,PMC10470795,yes,no,yes,No serious complication occurred in any patient during 1 month of follow-up,no,yes,no,AI draft. Limited reassurance. Check scope of reported events.
-41,PMC9123544,yes,yes,yes,no adverse events were reported throughout the duration of the study.,no,yes,no,AI draft.
-42,PMC8406114,yes,yes,no,,no,yes,no,AI draft.
-43,PMC8501409,no,no,no,,no,yes,yes,AI draft.
-44,PMC8686234,no,no,no,,no,yes,no,AI draft.
-45,PMC11718557,no,no,no,,no,yes,no,AI draft.
-46,PMC13004692,no,no,no,,no,yes,yes,AI draft.
-47,PMC8211489,partial,yes,yes,No AEs were observed in either group.,no,yes,no,AI draft.
-48,PMC7677021,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-49,PMC9873107,no,no,no,,no,no,no,AI draft. Authors explicitly state that they chose not to randomize clusters.
-50,PMC10247532,no,no,no,,no,yes,no,AI draft.
-51,PMC9152724,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-52,PMC11405258,no,no,no,,no,yes,yes,AI draft.
-53,PMC8848232,no,no,no,,no,yes,no,AI draft.
-54,PMC13869190,no,yes,yes,No adverse events or cyber incidents were reported during the trial.,no,yes,yes,AI draft.
-55,PMC10993129,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-56,PMC8391753,no,no,no,,no,yes,yes,AI draft.
-57,PMC13291564,no,no,yes,No adverse events or unintended effects related to the intervention were observed in either group.,no,yes,no,AI draft. Methods explicitly state that harms were not assessed.
-58,PMC10870789,yes,yes,yes,There were no immediate adverse events in either the AI-C or CC group.,no,yes,yes,AI draft.
-59,PMC11950923,partial,no,no,,no,yes,yes,AI draft.
-60,PMC7584059,yes,yes,yes,No serious AE was observed during and after the procedure of TET in either group.,no,yes,no,AI draft. Four versus five events. Neither arm had serious events.
-61,PMC10692866,yes,yes,yes,There were no adverse events requiring clinician intervention or participant withdrawal in this study.,no,yes,yes,AI draft.
-62,PMC7685924,no,no,no,,no,yes,no,AI draft.
-63,PMC6315222,no,no,no,,no,yes,yes,AI draft.
-64,PMC12136242,yes,no,no,,no,yes,yes,AI draft.
-65,PMC12560030,no,no,yes,there were no study-related adverse events in either group,no,yes,yes,AI draft. Limited reassurance. Check scope of reported events.
-66,PMC11038826,no,no,no,,no,yes,yes,AI draft.
-67,PMC13402774,yes,yes,yes,"In both conditions, no serious adverse events (SAEs) such as hospitalization, suicidality, or mental breakdown were recorded.",no,yes,yes,AI draft.
-68,PMC12752006,yes,yes,no,,yes,yes,yes,AI draft. Authors cite insufficient power for postoperative complications.
-69,PMC8857686,no,no,no,,no,yes,no,AI draft.
-70,PMC10495851,no,no,no,,no,yes,no,AI draft.
-71,PMC11968231,yes,no,no,,no,yes,no,AI draft.
-72,PMC6658854,no,no,no,,no,yes,no,AI draft.
-73,PMC11424957,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-74,PMC12798473,no,no,no,,no,yes,yes,AI draft.
-75,PMC10918504,no,yes,yes,No serious adverse events were observed,no,yes,no,AI draft.
-76,PMC7368373,no,no,no,,no,yes,no,AI draft.
-77,PMC10553342,no,no,no,,no,yes,no,AI draft.
-78,PMC6084875,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-79,PMC12991191,no,no,yes,No adverse events related to app use were reported.,no,yes,no,AI draft. Limited reassurance. Check scope of reported events.
-80,PMC13755777,yes,no,yes,No intervention-related adverse events were reported in either group.,no,yes,unsure,AI draft. Limited reassurance. Check scope of reported events.
-81,PMC5559098,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-82,PMC10115627,no,no,no,,no,yes,yes,AI draft.
-83,PMC13144116,no,no,no,,no,yes,no,AI draft.
-84,PMC8328289,no,no,no,,no,yes,yes,AI draft. AE denotes asthma exacerbation.
-85,PMC8197876,no,no,no,,no,yes,no,AI draft.
-86,PMC10194096,no,no,no,,no,yes,no,AI draft.
-87,PMC13053717,no,no,no,,no,yes,yes,AI draft.
-88,PMC9523020,no,no,yes,"There were four device malfunctions, but none resulted in an adverse event.",no,yes,yes,AI draft. Reassurance applies only to device malfunctions.
-89,PMC10346121,partial,no,no,,no,yes,no,AI draft.
-90,PMC11651722,no,no,yes,No study‐related adverse events were observed in the trial.,no,yes,yes,AI draft. Limited reassurance. Check scope of reported events.
-91,PMC6913733,no,no,no,,no,yes,no,AI draft.
-92,PMC7893500,no,yes,yes,There were no harms or unintended effects in either group.,no,yes,yes,AI draft.
-93,PMC12783782,no,no,no,,no,yes,yes,AI draft.
-94,PMC10818229,no,no,no,,no,yes,yes,AI draft.
-95,PMC12147261,no,no,no,,no,yes,yes,AI draft.
-96,PMC8277365,yes,no,no,,no,yes,no,AI draft.
-97,PMC11906115,no,no,no,,no,yes,yes,AI draft.
-98,PMC11167325,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-99,PMC12144468,yes,no,yes,There were no serious or device-related adverse events,no,yes,yes,AI draft. Limited reassurance. Check scope of reported events.
-100,PMC11496924,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-101,PMC11897676,no,no,yes,No exercise-related adverse events were identified during the intervention period.,no,yes,yes,AI draft. Limited reassurance. Check scope of reported events.
-102,PMC11004607,yes,yes,no,,no,yes,no,AI draft.
-103,PMC12766625,yes,no,no,,no,yes,no,AI draft.
-104,PMC10557965,no,no,yes,There were no serious adverse events.,no,yes,yes,AI draft. Limited reassurance. Check scope of reported events.
-105,PMC9892476,yes,yes,yes,No AEs were observed in any of the study arms.,no,yes,yes,AI draft.
-106,PMC7267848,no,no,no,,no,yes,no,AI draft.
-107,PMC11581659,no,no,no,,no,yes,no,AI draft.
-108,PMC9540709,no,no,no,,no,yes,yes,AI draft.
-109,PMC8321985,no,no,no,,no,yes,yes,AI draft.
-110,PMC12848485,no,no,yes,the intervention process was safe and feasible.,no,yes,yes,AI draft. Limited reassurance. Check scope of reported events.
-111,PMC11589799,no,no,no,,no,yes,no,AI draft.
-112,PMC12238790,no,no,no,,no,yes,no,AI draft.
-113,PMC10523222,no,no,no,,no,yes,yes,AI draft.
-114,PMC11178212,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-115,PMC11008590,no,no,no,,no,yes,no,AI draft.
-116,PMC9293940,no,no,no,,no,yes,no,AI draft.
-117,PMC12958658,no,no,yes,No serious adverse events related to REC occurred during the trial period,no,yes,yes,AI draft. Limited reassurance. Check scope of reported events.
-118,PMC9274388,no,no,no,,no,yes,yes,AI draft.
-119,PMC8317035,no,no,no,,no,yes,no,AI draft.
-120,PMC9856644,no,no,no,,no,yes,yes,AI draft.
-121,PMC10201196,no,no,no,,no,yes,yes,AI draft.
-122,PMC8976249,no,no,no,,no,yes,no,AI draft.
-123,PMC12880911,no,no,no,,no,yes,yes,AI draft.
-124,PMC10727482,no,no,no,,no,yes,yes,AI draft.
-125,PMC11344672,no,no,no,,no,yes,yes,AI draft.
-126,PMC12558103,no,no,yes,No adverse effects or harms were reported by participants in the intervention group,no,yes,no,AI draft. Limited reassurance. Check scope of reported events.
-127,PMC10413073,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-128,PMC12151454,no,no,no,,no,yes,no,AI draft.
-129,PMC9371537,no,no,yes,No serious adverse events were reported among both groups during the entire study.,no,yes,no,AI draft. Limited reassurance. Check scope of reported events.
-130,PMC7557506,no,no,no,,no,yes,no,AI draft.
-131,PMC8463950,no,no,no,,no,yes,no,AI draft.
-132,PMC13385896,yes,yes,no,,yes,yes,yes,AI draft. Authors cite low power for anastomotic leakage noninferiority.
-133,PMC7097721,no,no,no,,no,yes,no,AI draft.
-134,PMC11208490,no,no,no,,no,yes,yes,AI draft.
-135,PMC9878327,no,no,no,,no,yes,no,AI draft.
-136,PMC12310151,no,no,no,,no,yes,yes,AI draft.
-137,PMC10881728,no,no,no,,no,yes,no,AI draft.
-138,PMC7165314,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-139,PMC12022524,no,no,no,,no,yes,yes,AI draft.
-140,PMC12923516,no,no,no,,no,yes,yes,AI draft.
-141,PMC12071826,yes,yes,yes,The results were encouraging since the patients did not report any adverse events.,no,yes,no,AI draft.
-142,PMC10257028,yes,no,no,,no,yes,no,AI draft.
-143,PMC10337399,no,yes,yes,No adverse events were reported during the study period.,no,yes,no,AI draft.
-144,PMC11478283,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-145,PMC13735853,no,no,yes,No intervention-related adverse events were reported in either group.,no,yes,yes,AI draft. Limited reassurance. Check scope of reported events.
-146,PMC9532364,no,no,no,,no,yes,no,AI draft.
-147,PMC8931559,no,no,no,,no,yes,no,AI draft.
-148,PMC11840373,partial,yes,yes,No social harms or adverse events were reported.,no,yes,no,AI draft.
-149,PMC11303891,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-150,PMC10449800,no,no,no,,no,yes,no,AI draft.
-151,PMC7665949,no,yes,yes,There were no reported adverse events or harms during the trial.,no,yes,no,AI draft.
-152,PMC6510889,no,no,no,,no,yes,yes,AI draft.
-153,PMC11034422,no,no,no,,no,yes,no,AI draft.
-154,PMC12829050,no,no,no,,no,yes,no,AI draft.
-155,PMC11922172,no,no,no,,no,yes,no,AI draft.
-156,PMC12864920,no,no,no,,no,yes,yes,AI draft.
-157,PMC12825897,partial,no,yes,No major adverse events were reported during the study period,no,yes,yes,AI draft. Limited reassurance. Check scope of reported events.
-158,PMC8164115,no,no,no,,no,yes,no,AI draft.
-159,PMC12587017,no,yes,yes,None of the reported AEs was considered related to the device or the study intervention.,no,yes,no,AI draft.
-160,PMC13102284,no,yes,yes,No safety incidents or adverse events were reported during the study.,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-161,PMC7381046,no,no,no,,no,yes,no,AI draft.
-162,PMC11512038,no,no,no,,no,yes,yes,AI draft.
-163,PMC7528847,no,no,no,,no,yes,no,AI draft. Decision aid for breast cancer surgery.
-164,PMC9263095,no,no,yes,There were no adverse events related to study participation.,no,yes,no,AI draft. Limited reassurance. Check scope of reported events.
-165,PMC9547337,no,no,no,,no,yes,yes,AI draft.
-166,PMC13273208,no,no,no,,no,yes,yes,AI draft.
-167,PMC8353294,no,no,no,,no,yes,no,AI draft.
-168,PMC8760455,yes,yes,yes,No adverse events were observed in the trial.,no,yes,yes,AI draft.
-169,PMC13075628,no,no,no,,no,yes,yes,AI draft.
-170,PMC9754978,no,no,no,,no,yes,yes,AI draft.
-171,PMC13488134,partial,no,yes,No adverse events were deemed related to the study intervention,no,yes,yes,AI draft. Limited reassurance. Check scope of reported events.
-172,PMC9399636,no,no,no,,no,yes,yes,AI draft.
-173,PMC13737348,partial,no,yes,No study-related serious adverse events were reported during this pilot.,no,yes,unsure,AI draft. Limited reassurance. Check scope of reported events.
-174,PMC8525182,no,yes,yes,No adverse events occurred during the study.,no,yes,yes,AI draft.
-175,PMC10144327,no,yes,yes,No adverse events were found.,no,yes,no,AI draft.
-176,PMC10851123,yes,no,yes,No notable adverse effects were observed owing to the use of BalanceUP.,no,yes,yes,AI draft. Limited reassurance. Check scope of reported events.
-177,PMC13491411,no,no,no,,no,yes,yes,AI draft.
-178,PMC11485252,yes,yes,yes,There were no serious adverse events reported in relation to study participation,no,yes,yes,AI draft.
-179,PMC5478797,no,no,no,,no,yes,no,AI draft.
-180,PMC11662185,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-181,PMC12224418,partial,yes,yes,No adverse events occurred during the study period.,no,yes,no,AI draft.
-182,PMC13615972,yes,no,yes,No serious adverse events were recorded during the study,no,yes,yes,AI draft. Limited reassurance. Check scope of reported events.
-183,PMC7215523,partial,yes,no,,no,yes,yes,AI draft.
-184,PMC6906616,no,no,no,,no,yes,yes,AI draft.
-185,PMC11185911,no,no,no,,no,yes,yes,AI draft.
-186,PMC8822426,yes,no,yes,The participants of the intervention group did not report any serious adverse events,no,yes,no,AI draft. Limited reassurance. Check scope of reported events.
-187,PMC8423936,yes,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-188,PMC8693211,no,no,yes,Our cohort did not report any harm related to the use of multiorgan FCU.,no,yes,no,AI draft. Limited reassurance. Check scope of reported events.
-189,PMC12003177,yes,no,no,,no,yes,yes,AI draft.
-190,PMC10330012,yes,no,no,,no,yes,no,AI draft.
-191,PMC9039822,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-192,PMC12950329,yes,no,no,,yes,yes,yes,AI draft. Authors cite insufficient power for 30-day mortality.
-193,PMC13644689,no,no,no,,no,yes,no,AI draft.
-194,PMC11091805,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-195,PMC10337336,no,no,no,,no,yes,no,AI draft.
-196,PMC10495860,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-197,PMC12509012,no,no,no,,no,yes,yes,AI draft.
-198,PMC8414298,no,no,no,,no,yes,no,AI draft.
-199,PMC7489827,no,no,no,,no,yes,no,AI draft. Machine learning used for outcome extraction.
-200,PMC11612604,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-201,PMC12592896,yes,no,yes,No serious adverse events were reported during the study.,no,yes,no,AI draft. Limited reassurance. Check scope of reported events.
-202,PMC12079066,yes,yes,yes,There was no adverse event reported during the trial.,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-203,PMC11440712,no,no,no,,no,yes,yes,AI draft.
-204,PMC12082059,no,no,no,,no,yes,no,AI draft.
-205,PMC10550906,no,no,no,,no,yes,yes,AI draft.
-206,PMC12831264,no,yes,yes,There was no complication in this study.,no,yes,yes,AI draft.
-207,PMC8576562,no,no,no,,no,yes,no,AI draft.
-208,PMC7657721,no,no,no,,no,yes,yes,AI draft.
-209,PMC11784632,no,no,no,,no,yes,yes,AI draft.
-210,PMC12283064,yes,yes,yes,None of the patients in any of the 3 groups reported experiencing any adverse events,no,yes,no,AI draft.
-211,PMC11385050,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-212,PMC12396778,no,no,no,,no,yes,yes,AI draft.
-213,PMC13037975,no,no,no,,no,yes,yes,AI draft.
-214,PMC10186190,no,no,no,,no,yes,no,AI draft.
-215,PMC11221181,yes,yes,yes,No unintended consequences or harms were reported.,no,yes,no,AI draft.
-216,PMC12750077,no,no,no,,no,yes,no,AI draft.
-217,PMC13647142,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-218,PMC10504623,no,no,no,,no,yes,no,AI draft.
-219,PMC10364907,no,no,no,,no,yes,no,AI draft.
-220,PMC11365594,no,no,no,,no,yes,yes,AI draft.
-221,PMC12176647,yes,yes,yes,No adverse events were reported during the study.,no,yes,yes,AI draft.
-222,PMC7757616,yes,no,no,,no,yes,no,AI draft.
-223,PMC9361183,no,no,no,,no,yes,yes,AI draft.
-224,PMC7980114,no,no,no,,no,yes,yes,AI draft.
-225,PMC9152720,no,no,no,,no,yes,yes,AI draft.
-226,PMC7016618,no,no,no,,no,yes,no,AI draft.
-227,PMC11699681,no,no,no,,no,yes,no,AI draft.
-228,PMC11607577,no,no,no,,no,yes,no,AI draft.
-229,PMC12618418,yes,yes,yes,Adverse events including bleeding and perforation did not occur in either colonoscopy group.,no,yes,yes,AI draft.
-230,PMC10407813,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-231,PMC12533671,no,no,no,,no,yes,yes,AI draft.
-232,PMC7201142,no,no,no,,no,yes,no,AI draft.
-233,PMC12853117,no,no,no,,no,yes,no,AI draft.
-234,PMC11524745,no,no,no,,no,yes,yes,AI draft.
-235,PMC11176869,no,no,no,,no,yes,yes,AI draft.
-236,PMC12334111,yes,no,yes,No direct intervention-related injuries or adverse effects were reported.,no,yes,yes,AI draft. Limited reassurance. Check scope of reported events.
-237,PMC11564097,partial,no,yes,No medical adverse events were recorded,no,yes,yes,AI draft. Medical events and device effects classified separately.
-238,PMC12607807,no,no,no,,no,yes,yes,AI draft.
-239,PMC11232209,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-240,PMC12857902,no,yes,yes,There were no harmful events or unintended effects,no,yes,no,AI draft.
-241,PMC6343239,no,no,no,,no,yes,no,AI draft.
-242,PMC8080491,no,no,no,,no,yes,no,AI draft.
-243,PMC9680932,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-244,PMC10077642,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-245,PMC10695084,no,no,no,,no,yes,yes,AI draft.
-246,PMC11315670,no,no,no,,no,yes,yes,AI draft.
-247,PMC12645333,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-248,PMC9470372,partial,yes,yes,"there were no adverse events, such as bleeding and perforation in both groups",no,yes,no,AI draft.
-249,PMC13156539,no,no,no,,no,yes,no,AI draft.
-250,PMC8660785,yes,yes,yes,There were no adverse events during the intervention period.,no,yes,yes,AI draft.
-251,PMC11973126,no,no,yes,no adverse events occurred during the immersive experience.,no,yes,no,AI draft. Limited reassurance. Check scope of reported events.
-252,PMC10359989,no,yes,yes,No harm or unintended effects were reported in either group.,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
-253,PMC7445610,no,no,no,,no,yes,no,AI draft.
-254,PMC9857721,no,no,no,,no,yes,yes,AI draft.
-255,PMC11559106,no,no,no,,no,yes,yes,AI draft.
-256,PMC10779423,no,no,no,,no,yes,yes,AI draft.
-257,PMC7055745,no,yes,yes,none of these illnesses were related to the intervention.,no,yes,no,AI draft.
-258,PMC11237786,no,no,no,,no,yes,no,AI draft.
-259,PMC13247808,no,no,no,,no,yes,yes,AI draft.
-260,PMC13916883,no,no,no,,no,yes,unsure,AI draft. Confirm whether the intervention used AI.
+1,PMC13762686,no,no,no,,no,yes,yes,"Safety ratings concern the quality of chatbot answers, not events in patients."
+2,PMC10366966,no,yes,no,,no,yes,yes,One hospitalization in usual care and no additional events imply zero in the other arm.
+3,PMC10784572,partial,yes,yes,There were no adverse events during the study visits or fundus photography.,no,yes,yes,The zero-event statement covers visits and photography. Methods describe an independent monitoring board.
+4,PMC13270165,yes,yes,no,,no,yes,no,Unscheduled visits included gastrointestinal side effects in 1 versus 2 patients and infections in 2 versus 2. The authors discuss agentic AI as a future addition.
+5,PMC12138310,no,no,no,,no,yes,no,The authors stress the importance of demonstrating zero events without clearly stating that none occurred. They describe a rule-based agent.
+6,PMC12510439,yes,no,yes,No intervention-related serious adverse events were reported.,no,yes,no,Two motion sensors provided exercise feedback. The 12 linked events concern the intervention arm only.
+7,PMC8390722,no,no,no,,no,yes,no,
+8,PMC12579301,no,no,no,,no,yes,no,
+9,PMC9194662,no,no,no,,no,yes,no,
+10,PMC9650572,yes,no,no,,no,yes,no,The app arm had one serious event. The text gives no overall counts by arm.
+11,PMC10300712,yes,no,no,,no,yes,yes,One admission for dizziness was judged unlikely to be related. No complete arm comparison was given.
+12,PMC9379743,yes,no,no,,no,yes,no,The paper reports one unrelated serious event in the comparator arm. Further details are in the supplement.
+13,PMC13671679,yes,no,yes,"The tool was safe, adaptable, and associated with reductions in both carbon emissions and health care costs",no,yes,no,Practices were randomized and the analysis used patient consultation records. The team classified reports by risk of patient harm.
+14,PMC8561405,yes,no,no,,no,yes,yes,The authors describe similar side effects without giving arm counts.
+15,PMC11488162,no,no,no,,no,yes,yes,The trial enrolled surgical patients and randomized their case reviews. The endpoint was clinician prediction accuracy.
+16,PMC10131636,no,no,no,,no,yes,no,
+17,PMC11766411,partial,yes,yes,No adverse events were recorded (Table 1).,no,yes,yes,Methods list adverse events as an outcome without describing collection.
+18,PMC10337468,no,no,no,,no,yes,no,The tested chatbot used predefined rules and gamification. AI is discussed in the literature review.
+19,PMC11811869,partial,no,no,,no,no,no,Departments were randomized and imaging requests were evaluated. Individual patients were not tracked. No issue triggered board consultation.
+20,PMC12088618,no,no,no,,no,yes,yes,Computer vision assessed movement during exercise. The single negative incident was not assigned to a trial arm.
+21,PMC9009937,no,no,no,,no,yes,no,
+22,PMC12059970,yes,yes,no,,no,yes,yes,
+23,PMC11662253,yes,no,no,,no,yes,no,The authors give a pooled count of 165 patients with drug events. Arm counts cover only possibly or definitely related events.
+24,PMC12909003,no,no,no,,no,yes,yes,
+25,PMC8056293,no,yes,no,,no,yes,no,Both reported potential events occurred in the treatment group.
+26,PMC11303907,no,no,no,,no,yes,yes,
+27,PMC7078808,yes,yes,no,,no,yes,yes,The main text reports 33 events in the intervention arm and 30 in the control arm.
+28,PMC7267999,no,no,no,,no,yes,yes,The intervention used IBM Watson Conversation to automate chat.
+29,PMC12121543,yes,no,no,,no,yes,yes,Participants could contact investigators about adverse reactions.
+30,PMC6419998,no,no,no,,no,no,no,"The study randomized 3,511 providers and measured orders per provider."
+31,PMC5849292,yes,yes,no,,no,yes,no,"Significant bleeding rates were 12 versus 16 per 1,000 patients."
+32,PMC11840361,partial,yes,yes,No adverse events nor serious adverse events were reported.,no,yes,no,STARS used predefined replies. The authors list event counts as a feasibility outcome.
+33,PMC9971841,no,no,no,,no,yes,yes,
+34,PMC11780296,no,no,no,,no,yes,no,Deep learning refers to learning cessation strategies.
+35,PMC11036548,no,no,no,,no,yes,no,
+36,PMC12238029,partial,no,yes,No adverse events related to the preoperative consultation occurred in any group (p > 0.05).,no,yes,yes,Misleading information causing anxiety and withdrawal was a withdrawal criterion. The zero-event statement covers consultation-related events only.
+37,PMC13047332,yes,yes,yes,"No major procedure-related complications, such as bleeding or perforation, were observed in either group during the early and late periods.",no,yes,no,Oxygen saturation fell to 80–90% in 3 versus 8 patients. The reassurance covers major procedure-related complications.
+38,PMC12852673,yes,yes,no,,no,yes,yes,
+39,PMC7551118,no,yes,yes,No harms or unintended effects occurred during the study.,no,yes,no,The tested software used exercise instructions and a simplified decision algorithm.
+40,PMC10470795,yes,no,yes,No serious complication occurred in any patient during 1 month of follow-up,no,yes,no,The authors recorded complications but report zero serious complications only.
+41,PMC9123544,yes,yes,yes,no adverse events were reported throughout the duration of the study.,no,yes,no,Interviews captured serious events. The discussion also states that no adverse events occurred during the study.
+42,PMC8406114,yes,yes,no,,no,yes,no,The table reports patients with drug reactions in both arms at baseline and follow-up.
+43,PMC8501409,no,no,no,,no,yes,yes,
+44,PMC8686234,no,no,no,,no,yes,no,Secondary analysis of a randomized trial.
+45,PMC11718557,partial,no,no,,no,yes,no,The monitoring board found no excess safety signal. That does not establish zero events.
+46,PMC13004692,no,no,no,,no,yes,yes,
+47,PMC8211489,partial,yes,yes,No AEs were observed in either group.,no,yes,no,Methods list the 14-day event rate as a secondary outcome.
+48,PMC7677021,no,no,no,,no,yes,no,"The authors describe scripts, clinical tailoring and button responses."
+49,PMC9873107,no,no,no,,no,no,no,The authors explicitly state that they chose not to randomize clusters.
+50,PMC10247532,yes,no,no,,no,yes,no,Main text gives thresholds for both arms combined or shared bounds. Detailed event counts are in eTable 2.
+51,PMC9152724,no,no,no,,no,yes,unsure,The paper describes Facebook Messenger prompts but does not specify how the trial bot interpreted replies.
+52,PMC11405258,partial,no,no,,no,yes,yes,An independent data safety and monitoring committee oversaw the trial.
+53,PMC8848232,no,no,no,,no,yes,no,
+54,PMC13869190,no,yes,yes,No adverse events or cyber incidents were reported during the trial.,no,yes,yes,
+55,PMC10993129,no,no,no,,no,yes,yes,The chatbot used machine learning for intent detection.
+56,PMC8391753,no,no,no,,no,yes,yes,
+57,PMC13291564,no,no,yes,No adverse events or unintended effects related to the intervention were observed in either group.,no,yes,no,Methods explicitly say harms were not assessed. The later statement concerns intervention-related events only.
+58,PMC10870789,yes,yes,yes,There were no immediate adverse events in either the AI-C or CC group.,no,yes,yes,
+59,PMC11950923,partial,no,no,,no,yes,yes,Reported arm comparisons concern severe events.
+60,PMC7584059,yes,yes,yes,No serious AE was observed during and after the procedure of TET in either group.,no,yes,no,Four versus five events were reported. Neither group had a serious event.
+61,PMC10692866,yes,yes,yes,There were no adverse events requiring clinician intervention or participant withdrawal in this study.,no,yes,yes,Nonsevere hypoglycemia occurred 11 versus 10 times. No events required clinician intervention or withdrawal.
+62,PMC7685924,no,no,no,,no,yes,no,
+63,PMC6315222,no,no,no,,no,yes,yes,
+64,PMC12136242,yes,no,no,,no,yes,yes,
+65,PMC12560030,no,no,yes,there were no study-related adverse events in either group,no,yes,yes,The main text compares event frequency but gives no arm counts. Reassurance concerns study-related events.
+66,PMC11038826,no,yes,yes,There was no mucosal injury in either group.,no,yes,yes,The zero count in both groups is specific to mucosal injury.
+67,PMC13402774,yes,no,yes,"In both conditions, no serious adverse events (SAEs) such as hospitalization, suicidality, or mental breakdown were recorded.",no,yes,yes,The questionnaire table covers effects attributed to coaching. The zero count covers serious events only.
+68,PMC12752006,yes,yes,no,,yes,yes,yes,The limitations explicitly cite insufficient power for postoperative complications.
+69,PMC8857686,no,no,no,,no,yes,no,
+70,PMC10495851,no,no,no,,no,yes,no,
+71,PMC11968231,yes,no,no,,no,yes,no,
+72,PMC6658854,partial,no,no,,no,yes,no,Methods mention safety monitoring without specifying how harms were collected.
+73,PMC11424957,no,no,no,,no,yes,yes,SAP Conversational AI used language processing and machine learning to interpret input.
+74,PMC12798473,no,no,no,,no,yes,yes,
+75,PMC10918504,yes,yes,yes,No serious adverse events were observed,no,yes,no,Sputum induction caused 7 versus 8 events. No serious events occurred.
+76,PMC7368373,partial,no,no,,no,yes,no,The safety board reviewed interim results. Mortality and reinfection were clinical efficacy outcomes.
+77,PMC10553342,no,no,no,,no,yes,no,
+78,PMC6084875,no,no,no,,no,yes,no,"Shim used prewritten dialogue, keyword matching and conditional rules."
+79,PMC12991191,no,no,yes,No adverse events related to app use were reported.,no,yes,no,Reassurance covers app-related events only.
+80,PMC13755777,yes,no,yes,No intervention-related adverse events were reported in either group.,no,yes,unsure,Saemi delivered cognitive tasks via KakaoTalk. The authors do not describe the trial version’s underlying model.
+81,PMC5559098,no,no,no,,no,yes,no,The intervention used programmed dialogue scripts and media.
+82,PMC10115627,no,no,no,,no,no,yes,The trial randomized previously acquired echocardiograms. Its safety endpoint measured disagreement between readings.
+83,PMC13144116,no,no,no,,no,yes,no,
+84,PMC8328289,no,no,no,,no,yes,yes,"AE means asthma exacerbation, the disease outcome."
+85,PMC8197876,no,no,no,,no,yes,no,
+86,PMC10194096,no,no,no,,no,yes,no,
+87,PMC13053717,no,no,no,,no,yes,yes,
+88,PMC9523020,no,no,yes,"There were four device malfunctions, but none resulted in an adverse event.",no,yes,yes,The reassurance covers four device malfunctions only.
+89,PMC10346121,yes,no,no,,no,yes,no,Participants in one arm completed self-report measures. Further details are in the supplement.
+90,PMC11651722,no,no,yes,No study‐related adverse events were observed in the trial.,no,yes,yes,Only study-related events were ruled out.
+91,PMC6913733,no,no,no,,no,yes,no,
+92,PMC7893500,no,yes,yes,There were no harms or unintended effects in either group.,no,yes,yes,
+93,PMC12783782,no,no,no,,no,yes,yes,
+94,PMC10818229,no,no,no,,no,yes,yes,
+95,PMC12147261,no,no,no,,no,yes,yes,
+96,PMC8277365,yes,no,no,,no,yes,no,
+97,PMC11906115,no,no,no,,no,yes,yes,
+98,PMC11167325,no,no,no,,no,yes,no,The authors describe ELME as rule-based.
+99,PMC12144468,yes,no,yes,There were no serious or device-related adverse events,no,yes,yes,The authors exclude serious or device-related events only.
+100,PMC11496924,no,no,no,,no,yes,yes,A reinforcement learning algorithm personalized the intervention.
+101,PMC11897676,no,no,yes,No exercise-related adverse events were identified during the intervention period.,no,yes,yes,Only exercise-related events were ruled out.
+102,PMC11004607,yes,no,no,,no,yes,no,The text reports no significant difference. Arm frequencies appear in supplementary Table S3.
+103,PMC12766625,yes,no,yes,Adverse events are monitored and reported centrally throughout the trial; none have been reported.,no,yes,no,Methods state that central monitoring identified no events throughout the trial.
+104,PMC10557965,yes,no,yes,There were no serious adverse events.,no,yes,yes,Glucose monitoring measured time below range. The zero-event statement concerns serious events only.
+105,PMC9892476,yes,no,yes,No AEs were observed in any of the study arms.,no,yes,yes,"Methods limit event recording to intervention-related events, despite broader wording in Results."
+106,PMC7267848,no,no,no,,no,yes,no,
+107,PMC11581659,no,no,no,,no,yes,no,
+108,PMC9540709,yes,yes,no,,no,yes,yes,Table 3 gives perioperative event counts of 14 versus 27.
+109,PMC8321985,no,no,no,,no,yes,yes,
+110,PMC12848485,yes,no,yes,the intervention process was safe and feasible.,no,yes,yes,Methods describe follow-up safety assessments. The results address serious related events.
+111,PMC11589799,no,no,no,,no,yes,no,
+112,PMC12238790,no,no,no,,no,yes,no,
+113,PMC10523222,no,no,no,,no,yes,yes,
+114,PMC11178212,no,no,no,,no,yes,no,The program used prespecified SMS tailoring.
+115,PMC11008590,no,no,no,,no,yes,no,
+116,PMC9293940,no,no,no,,no,yes,no,
+117,PMC12958658,no,no,yes,No serious adverse events related to REC occurred during the trial period,no,yes,yes,The claim covers serious events related to REC only.
+118,PMC9274388,no,no,no,,no,yes,yes,
+119,PMC8317035,no,no,no,,no,yes,no,
+120,PMC9856644,no,no,no,,no,yes,yes,
+121,PMC10201196,no,no,no,,no,yes,yes,
+122,PMC8976249,no,no,no,,no,yes,no,
+123,PMC12880911,no,no,no,,no,yes,yes,
+124,PMC10727482,no,no,no,,no,yes,yes,
+125,PMC11344672,no,no,no,,no,yes,yes,
+126,PMC12558103,no,no,yes,No adverse effects or harms were reported by participants in the intervention group during the study period.,no,yes,no,The zero-event statement applies only to the intervention group.
+127,PMC10413073,no,no,no,,no,yes,no,Stressbot selected replies using predetermined rules.
+128,PMC12151454,no,no,no,,no,yes,no,
+129,PMC9371537,no,no,yes,No serious adverse events were reported among both groups during the entire study.,no,yes,no,Only serious events were ruled out.
+130,PMC7557506,no,no,no,,no,yes,no,
+131,PMC8463950,no,no,no,,no,yes,no,
+132,PMC13385896,yes,yes,no,,yes,yes,yes,The authors cite low power to establish safety noninferiority for anastomotic leakage.
+133,PMC7097721,no,no,no,,no,yes,no,
+134,PMC11208490,no,no,no,,no,yes,yes,
+135,PMC9878327,no,no,no,,no,yes,no,
+136,PMC12310151,no,yes,yes,There were no adverse outcomes reported.,no,yes,yes,The main cohort had randomized test order. A separate cohort of 20 patients was not randomized.
+137,PMC10881728,partial,yes,no,,no,yes,no,Methods list stoma problems. Table 5 gives complication counts by arm at one and three months.
+138,PMC7165314,no,no,no,,no,yes,no,Participants chose predefined responses.
+139,PMC12022524,no,no,no,,no,yes,yes,
+140,PMC12923516,yes,yes,no,,no,yes,yes,The trial measured adverse clinical deterioration events and reported group counts.
+141,PMC12071826,yes,yes,yes,The results were encouraging since the patients did not report any adverse events.,no,yes,no,
+142,PMC10257028,yes,no,no,,no,yes,no,
+143,PMC10337399,no,yes,yes,No adverse events were reported during the study period.,no,yes,no,
+144,PMC11478283,no,no,no,,no,yes,yes,The authors describe AI algorithms processing alerts.
+145,PMC13735853,no,no,yes,No intervention-related adverse events were reported in either group.,no,yes,yes,Pregnancy complications described the index pregnancy. The reassurance covers intervention-related events.
+146,PMC9532364,no,no,no,,no,yes,no,
+147,PMC8931559,no,no,no,,no,yes,no,
+148,PMC11840373,no,yes,yes,No social harms or adverse events were reported.,no,yes,no,The committee addressed recruitment delays. The paper does not describe harm collection in Methods.
+149,PMC11303891,no,no,no,,no,yes,no,The pilot preceded the language model feature. Free-form question answering was added after the pilot.
+150,PMC10449800,no,no,no,,no,yes,no,
+151,PMC7665949,no,yes,yes,There were no reported adverse events or harms during the trial.,no,yes,no,
+152,PMC6510889,no,no,no,,no,yes,yes,
+153,PMC11034422,no,no,no,,no,yes,no,
+154,PMC12829050,no,yes,no,,no,yes,no,The table reports nausea in 36 versus 37 participants and vomiting in 18 versus 12. Methods describe counseling about side effects.
+155,PMC11922172,no,no,no,,no,yes,no,
+156,PMC12864920,no,no,yes,no adverse consequences resulted from these incidents,no,yes,yes,The claim concerns consequences of incorrect answers after clinician intervention. It does not cover all events.
+157,PMC12825897,partial,no,yes,No major adverse events were reported during the study period (Tables 4 and 5).,no,yes,yes,Only major events were ruled out.
+158,PMC8164115,no,no,no,,no,yes,no,
+159,PMC12587017,yes,yes,yes,None of the reported AEs was considered related to the device or the study intervention.,no,yes,no,The trial reports events in 8 versus 14 patients. The authors judged none related.
+160,PMC13102284,no,yes,yes,No safety incidents or adverse events were reported during the study.,no,yes,yes,The trial included a ChatGPT-4o comparator.
+161,PMC7381046,no,no,no,,no,yes,no,
+162,PMC11512038,no,no,no,,no,yes,yes,
+163,PMC7528847,no,no,no,,no,yes,no,
+164,PMC9263095,no,no,yes,There were no adverse events related to study participation.,no,yes,no,Only events related to study participation were ruled out.
+165,PMC9547337,no,no,no,,no,yes,yes,
+166,PMC13273208,no,no,no,,no,yes,yes,
+167,PMC8353294,no,no,no,,no,yes,no,
+168,PMC8760455,yes,yes,yes,No adverse events were observed in the trial.,no,yes,yes,
+169,PMC13075628,no,no,no,,no,yes,yes,
+170,PMC9754978,no,no,no,,no,yes,yes,
+171,PMC13488134,yes,yes,yes,No adverse events were deemed related to the study intervention,no,yes,yes,Automated alerts and manual review identified 14 versus 12 clinical events. None was judged related.
+172,PMC9399636,no,no,no,,no,yes,yes,
+173,PMC13737348,partial,no,yes,No study-related serious adverse events were reported during this pilot.,no,yes,yes,The authors rule out serious study-related events.
+174,PMC8525182,no,yes,yes,No adverse events occurred during the study.,no,yes,yes,
+175,PMC10144327,no,yes,yes,No adverse events were found.,no,yes,no,
+176,PMC10851123,yes,no,yes,No notable adverse effects were observed owing to the use of BalanceUP.,no,yes,no,The authors propose adding AI in future versions. Reassurance is limited to notable adverse effects.
+177,PMC13491411,no,no,no,,no,yes,yes,
+178,PMC11485252,yes,yes,yes,There were no serious adverse events reported in relation to study participation,no,yes,yes,
+179,PMC5478797,no,no,no,,no,yes,no,
+180,PMC11662185,no,no,no,,no,yes,no,The WhatsApp intervention used a decision tree.
+181,PMC12224418,no,yes,yes,No adverse events occurred during the study period.,no,yes,no,Methods describe precautions and warnings about reactions. Results state that none occurred.
+182,PMC13615972,yes,no,yes,"No serious adverse events were recorded during the study, supporting safety.",no,yes,yes,Only serious events were ruled out.
+183,PMC7215523,partial,no,no,,no,yes,yes,The safety endpoint was restricted to events related to pharmacotherapy.
+184,PMC6906616,no,no,no,,no,yes,yes,
+185,PMC11185911,no,no,no,,no,yes,yes,
+186,PMC8822426,yes,no,yes,The participants of the intervention group did not report any serious adverse events,no,yes,no,The statement concerns serious events reported by intervention participants during telephone contacts.
+187,PMC8423936,yes,no,no,,no,yes,yes,The authors describe Woebot’s tailored empathy as an AI application.
+188,PMC8693211,yes,yes,yes,Our cohort did not report any harm related to the use of multiorgan FCU.,no,yes,no,The trial treated 30-day readmission as a safety measure and reported counts in both groups.
+189,PMC12003177,yes,no,no,,no,yes,yes,"The composite includes deaths, cerebrovascular events and major treatment-related serious events."
+190,PMC10330012,yes,no,no,,no,yes,no,
+191,PMC9039822,no,no,no,,no,yes,no,PACO used prewritten dialogue.
+192,PMC12950329,yes,yes,no,,yes,yes,yes,The authors monitored 30-day mortality for safety and explicitly note inadequate power. The table reports 7 versus 1 deaths.
+193,PMC13644689,no,no,no,,no,yes,no,The inference about thyroid tests does not establish zero trial events or overall intervention safety.
+194,PMC11091805,no,no,no,,no,yes,yes,The digital human used Dialogflow for conversation logic.
+195,PMC10337336,no,no,no,,no,yes,no,
+196,PMC10495860,no,no,no,,no,yes,no,The authors describe a simplified rule-based chatbot.
+197,PMC12509012,no,no,no,,no,yes,yes,
+198,PMC8414298,no,no,no,,no,yes,no,
+199,PMC7489827,yes,yes,yes,we did not detect any harm of the intervention,no,yes,no,The trial monitored deaths and emergency visits. Machine learning was used for data extraction.
+200,PMC11612604,no,no,no,,no,yes,yes,The trial used machine learning to personalize exercise.
+201,PMC12592896,yes,no,yes,No serious adverse events were reported during the study.,no,yes,no,Only serious events were ruled out.
+202,PMC12079066,yes,yes,yes,There was no adverse event reported during the trial.,no,yes,no,The intervention used a rule-based system with predefined responses.
+203,PMC11440712,no,no,no,,no,yes,yes,
+204,PMC12082059,no,no,no,,no,yes,no,
+205,PMC10550906,no,no,no,,no,yes,yes,
+206,PMC12831264,no,yes,yes,There was no complication in this study.,no,yes,yes,
+207,PMC8576562,no,no,no,,no,yes,no,
+208,PMC7657721,no,no,no,,no,yes,yes,
+209,PMC11784632,no,no,no,,no,yes,yes,
+210,PMC12283064,yes,yes,yes,None of the patients in any of the 3 groups reported experiencing any adverse events,no,yes,no,
+211,PMC11385050,no,no,no,,no,yes,unsure,Invitae used scripted replies and referred unmatched questions to counselors. The paper does not explain how it matched free text.
+212,PMC12396778,yes,no,no,,no,yes,yes,The system automatically detected severe distress and risk expressions.
+213,PMC13037975,yes,no,yes,"A data monitoring committee was formed to monitor the study and address any reported incidents or patient safety issues, but none were identified.",no,yes,yes,Methods describe committee oversight and report no incidents or patient safety issues.
+214,PMC10186190,no,no,no,,no,yes,no,Secondary analysis of a three-arm randomized trial.
+215,PMC11221181,yes,yes,yes,No unintended consequences or harms were reported.,no,yes,no,
+216,PMC12750077,no,no,no,,no,yes,no,
+217,PMC13647142,no,no,no,,no,yes,no,Researchers created the content and used branching dialogue.
+218,PMC10504623,no,no,no,,no,yes,no,
+219,PMC10364907,no,no,no,,no,yes,no,
+220,PMC11365594,no,no,no,,no,yes,yes,
+221,PMC12176647,yes,yes,yes,No adverse events were reported during the study.,no,yes,yes,
+222,PMC7757616,yes,no,no,,no,yes,no,Arm percentages in the baseline table describe prior hypoglycemia. Follow-up comparisons report P values.
+223,PMC9361183,no,no,no,,no,yes,yes,
+224,PMC7980114,no,no,no,,no,yes,yes,
+225,PMC9152720,no,no,no,,no,yes,yes,
+226,PMC7016618,no,no,no,,no,yes,no,
+227,PMC11699681,no,no,no,,no,yes,no,
+228,PMC11607577,no,no,no,,no,yes,no,
+229,PMC12618418,yes,yes,yes,Adverse events including bleeding and perforation did not occur in either colonoscopy group.,no,yes,yes,
+230,PMC10407813,no,no,no,,no,yes,yes,Woebot used language processing to flag risk expressions.
+231,PMC12533671,yes,yes,no,,no,yes,yes,Investigators reviewed records for bleeding and reported gastrointestinal bleeding in 2.5% versus 6.9%.
+232,PMC7201142,no,no,no,,no,yes,no,
+233,PMC12853117,no,no,no,,no,yes,no,The authors monitored device deficiencies and explicitly report that patient events were not systematically collected.
+234,PMC11524745,no,no,no,,no,yes,yes,
+235,PMC11176869,no,no,no,,no,yes,yes,
+236,PMC12334111,yes,no,yes,No direct intervention-related injuries or adverse effects were reported.,no,yes,yes,The claim covers injuries and effects directly attributed to the intervention.
+237,PMC11564097,partial,no,yes,"No medical adverse events were recorded, while adverse device effects were reviewed and recorded as protocol breaches.",no,yes,yes,The authors distinguish medical events from device effects classified as protocol breaches.
+238,PMC12607807,no,no,no,,no,yes,yes,
+239,PMC11232209,no,no,no,,no,yes,yes,Deep learning estimated three-dimensional posture.
+240,PMC12857902,no,yes,yes,There were no harmful events or unintended effects during the study.,no,yes,no,
+241,PMC6343239,no,no,no,,no,yes,no,
+242,PMC8080491,no,no,no,,no,yes,no,
+243,PMC9680932,no,no,no,,no,yes,yes,XiaoE used language processing and deep learning.
+244,PMC10077642,no,no,no,,no,yes,yes,The authors describe language processing to match user inquiries.
+245,PMC10695084,no,no,no,,no,yes,yes,
+246,PMC11315670,no,no,no,,no,yes,yes,
+247,PMC12645333,no,no,no,,no,yes,yes,The authors identify the HIV self-testing chatbot as NLP-based.
+248,PMC9470372,partial,yes,yes,"there were no adverse events, such as bleeding and perforation in both groups",no,yes,no,
+249,PMC13156539,no,no,no,,no,yes,no,
+250,PMC8660785,yes,yes,yes,There were no adverse events during the intervention period.,no,yes,yes,
+251,PMC11973126,no,no,yes,no adverse events occurred during the immersive experience.,no,yes,no,The zero-event statement covers the immersive experience only.
+252,PMC10359989,no,yes,yes,No harm or unintended effects were reported in either group.,no,yes,yes,The chatbot used language processing and machine learning.
+253,PMC7445610,no,no,no,,no,yes,no,
+254,PMC9857721,no,no,no,,no,yes,yes,
+255,PMC11559106,no,no,no,,no,yes,yes,
+256,PMC10779423,no,no,no,,no,yes,yes,
+257,PMC7055745,no,yes,yes,none of these illnesses were related to the intervention.,no,yes,no,One illness withdrawal occurred in each group. Neither illness was attributed to the intervention.
+258,PMC11237786,no,no,no,,no,yes,no,The authors describe the tested MISHA agent as rule-based.
+259,PMC13247808,no,no,no,,no,yes,yes,"The limited-power statement concerns vaccination uptake, not detection of harm."
+260,PMC13916883,no,no,no,,no,yes,no,The conversational flow followed predefined questions and decision trees.
