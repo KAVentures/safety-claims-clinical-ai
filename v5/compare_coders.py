@@ -1,4 +1,4 @@
-"""Agreement between our coding and the second AI coder. Run in this folder."""
+"""Agreement between our coding and the second coder (physician author with ChatGPT). Run in this folder."""
 import csv,math
 from collections import Counter
 T={r['pmcid']:r for r in csv.DictReader(open('trials.csv'))};S={r['pmcid']:r for r in csv.DictReader(open('second_coder.csv')) if r['pmcid'] in T}

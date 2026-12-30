@@ -1,7 +1,7 @@
 pmcid,field,old,new,reason
 PMC13007977,row,included,excluded,sub-analysis of a trial already included (PMC11589799)
 PMC9886135,row,included,excluded,describes itself as reporting secondary analyses
-PMC9873107,row,included,excluded,cluster order was not randomised; found by the ChatGPT reader and confirmed in the paper
+PMC9873107,row,included,excluded,cluster order was not randomised; found by the second coder and confirmed in the paper
 PMC11171710,row,included,excluded,patients were not randomised between AI and comparison
 PMC10918504,methods,no,partial,second reading: adverse outcomes listed as an outcome
 PMC12003177,methods,partial,yes,second reading: safety events defined and reviewed

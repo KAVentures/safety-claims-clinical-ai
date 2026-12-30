@@ -1,13 +1,13 @@
 # No harm found, but how did they look? (version 5, 30 December 2026)
 
-Exploratory comparison of harm reporting in 151 clinical AI trials and 108 non-AI trials of non-drug care. Coded by two AI systems. No completed physician coding is included yet.
+Exploratory comparison of harm reporting in 151 clinical AI trials and 108 non-AI trials of non-drug care. Coded first by Claude, then by the physician author with ChatGPT drafting the answers. No independent physician check yet.
 
 - `manuscript.md`: the paper
 - `trials.csv`: one row per trial with PMC ID, link, coding and the quoted safety statement
 - `corrections.csv`: every code changed after a second reading or a consistency check, with the reason
 - `excluded.txt`: candidates that were excluded or could not be opened
 - `analyse.py`: run `python analyse.py` in this folder (needs scipy); output is saved in `results.txt`
-- `second_coder.csv`: ChatGPT coding of the same papers, as received
+- `second_coder.csv`: coding by the physician author with ChatGPT, as received (its notes still read "AI draft")
 - `compare_coders.py` and `coder_agreement.txt`: agreement, and the comparison repeated with the second coder alone
 - `physician_check_form.xlsx`: blank form for two physicians, without the AI coding. Rows 1 to 60 are a random sample; start there. Skip PMC9873107 (row 49), which was excluded after the form was made.
 
