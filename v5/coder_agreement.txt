@@ -1,0 +1,15 @@
+all trials
+  method clear or not: 236/259 (91%), kappa 0.71
+  methods: 215/259 (83%), kappa 0.62
+  by_arm: 212/259 (82%), kappa 0.41
+  reassuring: 246/259 (95%), kappa 0.88
+random rows 1-60
+  method clear or not: 56/59 (95%), kappa 0.88
+  methods: 50/59 (85%), kappa 0.75
+  by_arm: 46/59 (78%), kappa 0.47
+  reassuring: 54/59 (92%), kappa 0.80
+comparison using the second coder alone
+  method clear: AI 28/151 (19%), non-AI 22/108 (20%), diff -1.8 (-11.9 to 7.7)
+  results by group: AI 26/151 (17%), non-AI 21/108 (19%), diff -2.2 (-12.1 to 7.1)
+  reassuring: AI 37/151 (25%), non-AI 30/108 (28%), diff -3.3 (-14.3 to 7.3)
+  reassuring 67 without clear method 42

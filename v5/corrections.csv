@@ -1,6 +1,7 @@
 pmcid,field,old,new,reason
 PMC13007977,row,included,excluded,sub-analysis of a trial already included (PMC11589799)
 PMC9886135,row,included,excluded,describes itself as reporting secondary analyses
+PMC9873107,row,included,excluded,cluster order was not randomised; found by the ChatGPT reader and confirmed in the paper
 PMC11171710,row,included,excluded,patients were not randomised between AI and comparison
 PMC10918504,methods,no,partial,second reading: adverse outcomes listed as an outcome
 PMC12003177,methods,partial,yes,second reading: safety events defined and reviewed
@@ -11,7 +12,6 @@ PMC11405258,methods,no,partial,"safety committee, officer or data monitoring cod
 PMC9009937,methods,no,partial,"safety committee, officer or data monitoring coded partial everywhere it was found"
 PMC11811869,methods,no,partial,"safety committee, officer or data monitoring coded partial everywhere it was found"
 PMC10784572,methods,no,partial,"safety committee, officer or data monitoring coded partial everywhere it was found"
-PMC10692866,by_arm,yes,no,second reading: statement is qualified and not given by group
 PMC12783782,reassuring,yes,no,second reading: statement appears in abstract only
 PMC12783782,quote,No adverse events related to the intervention occurred,,statement appears in abstract only
 PMC12880911,reassuring,yes,no,"second reading: statement concerns chatbot outputs, not patients"
@@ -23,9 +23,11 @@ PMC10194096,quote,further bolstering its safety and efficacy,,statement rests on
 PMC12829050,methods,partial,no,second reading: mentioned in abstract only
 PMC11718557,methods,no,partial,"safety committee, officer or data monitoring coded partial everywhere it was found"
 PMC7368373,methods,no,partial,second reading: diarrhoea listed as outcome only
+PMC12059970,methods,partial,yes,checked after reader comparison: glucose events tabulated from scheduled measurements
+PMC11485252,methods,no,partial,checked after reader comparison: deaths and adverse outcomes listed as outcomes only
+PMC12752006,methods,no,partial,checked after reader comparison: complications listed as an endpoint
 PMC10557965,quote,No adverse events occurred,There were no serious adverse events,quote replaced with wording confirmed in main text
 PMC11651722,quote,No significant adverse events were observed,No study-related adverse events were observed in the trial,quote replaced with wording confirmed in main text
-PMC9873107,quote,without safety concerns,safely triaged to pneumonia management at home,quote replaced with wording confirmed in main text
 PMC13488134,quote,PARAPHRASE: no adverse events were deemed related to the intervention,No adverse events were deemed related to the study intervention,quote replaced with wording confirmed in main text
 PMC12852673,quote,"PARTIAL QUOTE: feasibility, efficacy, and safety","feasibility, efficacy, and safety of a real-time cloud-based polyp CADe system",quote replaced with wording confirmed in main text
 PMC12071826,quote,Endo-Wing is a safe and reliable distal attachment device that does not cause any short-term complications,safe and reliable distal attachment device,quote replaced with wording confirmed in main text
@@ -45,7 +47,6 @@ PMC11897676,ai_type,ml,unclear,AI type taken from the paper on re-reading
 PMC10366966,ai_type,ml,unclear,AI type taken from the paper on re-reading
 PMC11784632,ai_type,ml,unclear,AI type taken from the paper on re-reading
 PMC12121543,ai_type,ml,unclear,AI type taken from the paper on re-reading
-PMC9873107,ai_type,ml,unclear,AI type taken from the paper on re-reading
 PMC11651722,ai_type,ml,unclear,AI type taken from the paper on re-reading
 PMC8423936,ai_type,ml,unclear,AI type taken from the paper on re-reading
 PMC10201196,ai_type,ml,unclear,AI type taken from the paper on re-reading

@@ -1,6 +1,6 @@
 # No harm found, but how did they look?
 
-Harm reporting in 260 trials: clinical AI against comparable non-AI care
+Harm reporting in 259 trials: clinical AI against comparable non-AI care
 
 Dec 30, 2026 · @Kinvectum AB 559435-3715
 
@@ -8,15 +8,15 @@ Dec 30, 2026 · @Kinvectum AB 559435-3715
 
 **Background.** Trials of clinical artificial intelligence (AI) often report that no harm occurred. That means little unless readers know how harm was looked for. We found no earlier study testing whether AI trials differ from comparable non-AI trials.
 
-**Methods.** Exploratory study. We read the main text of 152 randomised AI trials and 108 randomised trials of non-drug, non-AI care in similar fields, asking the same questions of each. We read 167 of the papers twice, including every one with a positive code.
+**Methods.** Exploratory study. We read the main text of 151 randomised AI trials and 108 randomised trials of non-drug, non-AI care in similar fields, asking the same questions of each. We read 166 of the papers twice, including every one with a positive code. A second AI system then coded all 259.
 
-**Results.** Only 48 of 260 trials (18%) clearly described how harms were collected: 24 of 152 AI trials (16%) and 24 of 108 non-AI trials (22%; difference −6 percentage points, 95% CI −17 to 3). Reassuring safety statements were about equally common, at 47 of 152 (31%) and 34 of 108 (31%). Of these 81 statements, 54 came from trials without a clearly described method, and 35 of those gave no method at all. Harm results were given by group in 24 of 48 trials with a clear method, against 12 of 178 with none.
+**Results.** Only 49 of 259 trials (19%) clearly described how harms were collected: 25 of 151 AI trials (17%) and 24 of 108 non-AI trials (22%; difference −6 percentage points, 95% CI −16 to 4). Reassuring safety statements were about equally common, at 46 of 151 (30%) and 34 of 108 (31%). Of these 80 statements, 52 came from trials without a clearly described method, and 34 of those gave no method at all. Harm results were given by group in 25 of 49 trials with a clear method, against 11 of 176 with none.
 
-**Conclusion.** In both groups, about two in three reassuring statements came without a clear account of how harm was sought. The problem appears to be shared with other trials of non-drug care rather than special to AI, although a moderate difference cannot be ruled out. Physicians have not yet checked the coding.
+**Conclusion.** In both groups, about two in three reassuring statements came without a clear account of how harm was sought. The problem appears to be shared with other trials of non-drug care rather than special to AI, although a moderate difference cannot be ruled out. The second system’s coding gave the same picture. The coding still needs checking by physicians.
 
 ## Methods
 
-**AI trials.** We included 152 randomised trials of AI used with patients or the public. Thirty-one came from our pilot in the JMIR and JAMA journal families, mostly from the trial list of [a published systematic review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13704068). The rest came from that same list and from title searches of Europe PMC and OpenAlex, mainly a set of 124 candidates. No trial was chosen for what it said about safety.
+**AI trials.** We included 151 randomised trials of AI used with patients or the public. Thirty-one came from our pilot in the JMIR and JAMA journal families, mostly from the trial list of [a published systematic review](https://pmc.ncbi.nlm.nih.gov/articles/PMC13704068). The rest came from that same list and from title searches of Europe PMC and OpenAlex, mainly a set of 124 candidates. No trial was chosen for what it said about safety.
 
 **Non-AI trials.** We drew candidates from OpenAlex for the same broad fields: apps and other digital care, clinical decision support and services, and colonoscopy. We worked down each list in order. We excluded drugs, supplements, surgery, brain stimulation, clinician-only trials, secondary analyses and anything using AI. Two candidates that turned out to use AI were moved to the AI group. We stopped once the total passed 250, so some candidates were never read.
 
@@ -24,23 +24,27 @@ Dec 30, 2026 · @Kinvectum AB 559435-3715
 
 **Questions.** For each main text: did the Methods say how harms were collected, were harm results given by group, and was there a statement that the intervention was safe or that no adverse, serious or related events occurred? Methods were coded yes, partial or no. Partial covers harms only listed as an outcome, or a safety committee with no further detail.
 
-**Reading.** An AI reader extracted the answers and a second AI system coded them, knowing which trials used AI. We then re-read 167 papers (105 AI, 62 non-AI): a random sample of 40, all remaining trials with a positive code, and trials whose type of AI needed confirming. The re-reading changed one harm code in 14 of the 167. In the random sample, the coding of methods agreed in 37 of 40, and of reassuring statements in all 39 that could be compared. This measures consistency, not accuracy. All changes are logged in the data files.
+**Reading.** An AI reader extracted the answers and a second AI system coded them, knowing which trials used AI. We then re-read 166 papers (104 AI, 62 non-AI): a random sample of 40, all remaining trials with a positive code, and trials whose type of AI needed confirming. The re-reading changed one harm code in 13 of the 166. In the random sample, the coding of methods agreed in 37 of 40, and of reassuring statements in all 39 that could be compared. This measures consistency, not accuracy. All changes are logged in the data files.
+
+**Second coder.** ChatGPT coded every paper on a blank form that did not show our answers. Where its answer suggested we were wrong, we went back to several of the papers. This changed three of our codes and removed one trial that had not been randomised. The agreement figures below use our codes after these changes. A third form, from Grok, was not used: 209 of its 260 rows held the same default answer and note, and some notes described the wrong paper.
 
 **Analysis.** We report differences with 95% Newcombe intervals and Fisher exact tests, and a Mantel-Haenszel difference that adjusts for field. No protocol was registered.
 
 ## Results
 
-| Measure | AI trials (152) | Non-AI trials (108) | Difference, points (95% CI) |
+| Measure | AI trials (151) | Non-AI trials (108) | Difference, points (95% CI) |
 | --- | --- | --- | --- |
-| Harm collection clearly described | 24 (16%) | 24 (22%) | −6 (−17 to 3) |
-| Clearly or partly described | 45 (30%) | 37 (34%) | −5 (−16 to 7) |
-| Harm results given by group | 28 (18%) | 24 (22%) | −4 (−14 to 6) |
-| Reassuring safety statement | 47 (31%) | 34 (31%) | −1 (−12 to 11) |
-| Reassuring, with no clear method | 32 (21%) | 22 (20%) | 1 (−10 to 10) |
+| Harm collection clearly described | 25 (17%) | 24 (22%) | −6 (−16 to 4) |
+| Clearly or partly described | 46 (30%) | 37 (34%) | −4 (−15 to 7) |
+| Harm results given by group | 28 (19%) | 24 (22%) | −4 (−14 to 6) |
+| Reassuring safety statement | 46 (30%) | 34 (31%) | −1 (−12 to 10) |
+| Reassuring, with no clear method | 30 (20%) | 22 (20%) | −1 (−11 to 9) |
 
-None of these differences was statistically significant. Adjusting for field gave almost the same answer: −6 points (−16 to 3) for clearly described methods and 0 points (−11 to 11) for reassuring statements. Leaving out 20 rule-based tools changed little.
+None of these differences was statistically significant. Adjusting for field gave almost the same answer: −6 points (−15 to 4) for clearly described methods and −1 point (−12 to 10) for reassuring statements. Leaving out 20 rule-based tools changed little.
 
-Reporting varied more by field than by use of AI. Harm collection was clearly described in 27 of 157 digital trials, 11 of 72 clinical trials and 10 of 31 colonoscopy and endoscopy trials.
+**A second coder found the same picture.** Using ChatGPT’s answers alone, 19% of AI trials and 20% of non-AI trials clearly described harm collection, and 25% and 28% gave a reassuring statement. Of its 67 reassuring statements, 42 came without a clear method. It agreed with us on whether a clear method was described in 236 of 259 trials (kappa 0.71) and on reassuring statements in 246 (kappa 0.88). Agreement on harm results by group was weaker, at 212 of 259 (kappa 0.41), so that row is the least certain. Many of these disagreements were about whether “no adverse events occurred” counts as a result for each group.
+
+Reporting varied more by field than by use of AI. Harm collection was clearly described in 27 of 157 digital trials, 12 of 71 clinical trials and 10 of 31 colonoscopy and endoscopy trials.
 
 Only three trials listed low power to detect harm or complications as a limitation: [two](https://pmc.ncbi.nlm.nih.gov/articles/PMC12752006) [of AI](https://pmc.ncbi.nlm.nih.gov/articles/PMC13385896) and [one of a birth decision tool](https://pmc.ncbi.nlm.nih.gov/articles/PMC7267848). Four papers were cut off before we could read their limitations.
 
@@ -57,7 +61,7 @@ We chose these after seeing the results, to illustrate the problem. All but Pave
 
 | Trial | Outcome | AI or digital group | Comparison | Difference, points (95% CI) |
 | --- | --- | --- | --- | --- |
-| [Mathioudakis 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12560030/), AI diabetes coaching | Any recorded adverse event (awaiting check) | 66 of 183 (36.1%) | 21 of 185 (11.4%) | 24.7 (16.2 to 32.8) |
+| [Mathioudakis 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12560030/), AI diabetes coaching | Any recorded adverse event | 66 of 183 (36.1%) | 21 of 185 (11.4%) | 24.7 (16.2 to 32.8) |
 | [Nigeria 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11485252), AI heart screening in pregnancy and after birth | Death from any cause | 12 of 587 (2.0%) | 3 of 608 (0.5%) | 1.6 (0.3 to 3.1) |
 | [Digital cancer pain care 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8406114), not described as AI | Any adverse drug reaction at week 4 | 36 of 51 (70.6%) | 20 of 49 (40.8%) | 29.8 (10.3 to 46.3) |
 | [Pavel 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7492960), AI seizure detection | Inappropriate seizure medication in newborns without seizures | 10 of 96 (10.4%) | 4 of 92 (4.3%) | 6.1 (−0.3 to 13.5) |
@@ -91,14 +95,14 @@ Earlier reviews examined reporting within AI trials. [Martindale and colleagues]
 
 ## Limitations
 
-- **Unverified coding.** No physician has checked the coding. The AI coder knew which trials used AI, and partial methods needed judgement.
-- **Second reading was not blinded.** The same AI system did both rounds. The 93 trials read once had no positive code, so something could still have been missed in them.
-- **Not proof of equality.** The intervals still allow a gap of up to about 17 points in clearly described methods.
+- **AI coding.** Both sets of coding came from AI systems, which may share blind spots. No completed physician coding is included. Our coder knew which trials used AI, and partial methods needed judgement.
+- **Second reading was not blinded.** The same AI system did both rounds. The 93 trials we read once had no positive code, so something could still have been missed in them.
+- **Not proof of equality.** The intervals still allow a gap of up to about 16 points in clearly described methods.
 - **Main text only.** Methods may sit in supplements or protocols that we did not open. “Not described” does not mean “not done”.
 - **Selection.** We used only papers free to read in PubMed Central and mostly found them by title. Groups were compared by broad field, not matched one to one by year, journal or size.
-- **AI type.** Papers often did not say what kind of AI they used. We recorded 26 of 152 as unclear.
-- **Supplement data.** The diabetes counts come from Supplement 2, eTable 20a, as extracted in an earlier version of this project. We could not reopen that file, and they must be checked before submission.
+- **AI type.** Papers often did not say what kind of AI they used. We recorded 25 of 151 as unclear.
+- **Supplement data.** The diabetes counts come from Supplement 2, eTable 20a, as extracted in an earlier version of this project. The physician author has since confirmed them against that file.
 
 ## Declarations
 
-Claude performed the searches, coding, analysis and drafting for this version. ChatGPT contributed to earlier versions, including the diabetes trial extraction. Human verification, funding, competing interests and author contributions are still to be completed. Only published aggregate data were used.
+Claude performed the searches, coding, analysis and drafting for this version. ChatGPT was the second coder and contributed to earlier versions, including the diabetes trial extraction. The physician author confirmed the diabetes trial counts. Physician checking of the coding, funding, competing interests and author contributions are still to be completed. Only published aggregate data were used.

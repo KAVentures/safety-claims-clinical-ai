@@ -1,13 +1,15 @@
 # No harm found, but how did they look? (version 5, 30 December 2026)
 
-Exploratory comparison of harm reporting in 152 clinical AI trials and 108 non-AI trials of non-drug care. AI-assisted, not yet checked by a physician.
+Exploratory comparison of harm reporting in 151 clinical AI trials and 108 non-AI trials of non-drug care. Coded by two AI systems. No completed physician coding is included yet.
 
 - `manuscript.md`: the paper
 - `trials.csv`: one row per trial with PMC ID, link, coding and the quoted safety statement
 - `corrections.csv`: every code changed after a second reading or a consistency check, with the reason
 - `excluded.txt`: candidates that were excluded or could not be opened
 - `analyse.py`: run `python analyse.py` in this folder (needs scipy); output is saved in `results.txt`
-- `physician_check_form.xlsx`: blank form for two physicians, without the AI coding. Rows 1 to 60 are a random sample; start there.
+- `second_coder.csv`: ChatGPT coding of the same papers, as received
+- `compare_coders.py` and `coder_agreement.txt`: agreement, and the comparison repeated with the second coder alone
+- `physician_check_form.xlsx`: blank form for two physicians, without the AI coding. Rows 1 to 60 are a random sample; start there. Skip PMC9873107 (row 49), which was excluded after the form was made.
 
 Notes on the columns:
 
@@ -17,4 +19,4 @@ Notes on the columns:
 - `ai_type` is `unclear` when the paper does not say.
 - `domain` was assigned by us from the topic of the trial.
 
-Check before use: the diabetes trial counts (Supplement 2, eTables 9 and 20a), which could not be reopened for this version, and the quotes.
+The physician author confirmed the diabetes trial adverse event counts against Supplement 2, eTable 20a. Quotes still need checking.
