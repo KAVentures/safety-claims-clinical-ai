@@ -1,0 +1,257 @@
+pmcid,link,working_label,group,ai_type,domain,methods,by_arm,reassuring,power_limit,quote,read_twice
+PMC8501409,https://pmc.ncbi.nlm.nih.gov/articles/PMC8501409/,Anan 2021,AI,unclear,digital,no,no,no,no,,yes
+PMC7215523,https://pmc.ncbi.nlm.nih.gov/articles/PMC7215523/,Carrasco-Hernandez 2020,AI,ml,digital,yes,yes,yes,no,participants did not experience abnormal adverse effects,yes
+PMC11612604,https://pmc.ncbi.nlm.nih.gov/articles/PMC11612604/,Doherty 2024,AI,ml,digital,no,no,no,no,,yes
+PMC5478797,https://pmc.ncbi.nlm.nih.gov/articles/PMC5478797/,Fitzpatrick 2017,AI,rule,digital,no,no,no,no,,yes
+PMC6315222,https://pmc.ncbi.nlm.nih.gov/articles/PMC6315222/,Fulmer 2018,AI,ml,digital,no,no,no,no,,yes
+PMC10727482,https://pmc.ncbi.nlm.nih.gov/articles/PMC10727482/,Chen 2023,AI,unclear,digital,no,no,no,no,,yes
+PMC9152720,https://pmc.ncbi.nlm.nih.gov/articles/PMC9152720/,Itoh 2022,AI,unclear,digital,no,no,no,no,,yes
+PMC11303907,https://pmc.ncbi.nlm.nih.gov/articles/PMC11303907/,Knitza 2024,AI,unclear,clinical,no,no,no,no,,yes
+PMC11897676,https://pmc.ncbi.nlm.nih.gov/articles/PMC11897676/,Li G 2025,AI,unclear,digital,partial,no,yes,no,No exercise-related adverse events were identified during the intervention period,yes
+PMC7980114,https://pmc.ncbi.nlm.nih.gov/articles/PMC7980114/,Lustrek 2021,AI,ml,digital,no,no,no,no,,yes
+PMC9274388,https://pmc.ncbi.nlm.nih.gov/articles/PMC9274388/,Olano-Espinosa 2022,AI,unclear,digital,no,no,no,no,,yes
+PMC10366966,https://pmc.ncbi.nlm.nih.gov/articles/PMC10366966/,Sadeh-Sharvit 2023,AI,unclear,digital,no,yes,yes,no,No additional adverse events were recorded,yes
+PMC11784632,https://pmc.ncbi.nlm.nih.gov/articles/PMC11784632/,Shade 2025,AI,unclear,digital,no,no,no,no,,yes
+PMC12138310,https://pmc.ncbi.nlm.nih.gov/articles/PMC12138310/,Sharp 2025,AI,rule,digital,no,no,no,no,,yes
+PMC8561405,https://pmc.ncbi.nlm.nih.gov/articles/PMC8561405/,Turino 2021,AI,ml,digital,yes,no,no,no,,yes
+PMC12121543,https://pmc.ncbi.nlm.nih.gov/articles/PMC12121543/,Xiao 2025,AI,unclear,digital,partial,no,no,no,,yes
+PMC11496924,https://pmc.ncbi.nlm.nih.gov/articles/PMC11496924/,Aguilera 2024,AI,ml,digital,no,no,no,no,,yes
+PMC7657721,https://pmc.ncbi.nlm.nih.gov/articles/PMC7657721/,Alfonsi 2020,AI,ml,digital,no,no,no,no,,yes
+PMC11906115,https://pmc.ncbi.nlm.nih.gov/articles/PMC11906115/,Chatbot vs nurse hotline 2025,AI,llm,digital,no,no,no,no,,yes
+PMC11185911,https://pmc.ncbi.nlm.nih.gov/articles/PMC11185911/,AI-TA app 2024,AI,unclear,digital,no,no,no,no,,yes
+PMC12396778,https://pmc.ncbi.nlm.nih.gov/articles/PMC12396778/,Psy-Bot 2025,AI,ml,digital,no,no,no,no,,yes
+PMC12310151,https://pmc.ncbi.nlm.nih.gov/articles/PMC12310151/,Autonomous Cognitive Examination 2025,AI,ml,clinical,no,no,yes,no,There were no adverse outcomes reported,yes
+PMC12088618,https://pmc.ncbi.nlm.nih.gov/articles/PMC12088618/,Computer-vision exercise app 2025,AI,unclear,digital,no,no,no,no,,yes
+PMC7893500,https://pmc.ncbi.nlm.nih.gov/articles/PMC7893500/,Jayakumar 2021,AI,ml,clinical,no,yes,yes,no,There were no harms or unintended effects in either group,yes
+PMC12560030,https://pmc.ncbi.nlm.nih.gov/articles/PMC12560030/,Mathioudakis 2025,AI,ml,digital,no,no,yes,no,there were no study-related adverse events in either group,yes
+PMC10692866,https://pmc.ncbi.nlm.nih.gov/articles/PMC10692866/,Nayak 2023,AI,rule,clinical,no,yes,yes,no,There were no adverse events requiring clinician intervention or participant withdrawal in this study,yes
+PMC9361183,https://pmc.ncbi.nlm.nih.gov/articles/PMC9361183/,Piette 2022,AI,ml,digital,no,no,no,no,,yes
+PMC9857721,https://pmc.ncbi.nlm.nih.gov/articles/PMC9857721/,Manz 2023,AI,ml,clinical,no,no,no,no,,yes
+PMC7078808,https://pmc.ncbi.nlm.nih.gov/articles/PMC7078808/,Wijnberge 2020,AI,ml,clinical,yes,yes,no,no,,yes
+PMC9856644,https://pmc.ncbi.nlm.nih.gov/articles/PMC9856644/,Recommender smoking cessation 2023,AI,ml,digital,no,no,no,no,,yes
+PMC12059970,https://pmc.ncbi.nlm.nih.gov/articles/PMC12059970/,iNCDSS insulin titration 2025,AI,ml,clinical,yes,yes,yes,no,The safety of the iNCDSS was further supported by its numerically lower rates of hypoglycemia,yes
+PMC9194662,https://pmc.ncbi.nlm.nih.gov/articles/PMC9194662/,Text messaging vaccination 2022,Control,,digital,no,no,no,no,,yes
+PMC8857686,https://pmc.ncbi.nlm.nih.gov/articles/PMC8857686/,CBT gaming disorder 2022,Control,,digital,no,no,no,no,,no
+PMC8693211,https://pmc.ncbi.nlm.nih.gov/articles/PMC8693211/,Focused ultrasound 2021,Control,,clinical,no,no,yes,no,Our cohort did not report any harm related to the use of multiorgan FCU,yes
+PMC7489827,https://pmc.ncbi.nlm.nih.gov/articles/PMC7489827/,Benchmark spine reports 2020,Control,,clinical,yes,yes,yes,no,no evidence of increased deaths or emergency department visits in the intervention vs control group,yes
+PMC8931559,https://pmc.ncbi.nlm.nih.gov/articles/PMC8931559/,Default order HCV 2022,Control,,clinical,no,no,no,no,,no
+PMC10346121,https://pmc.ncbi.nlm.nih.gov/articles/PMC10346121/,Internet emotion regulation 2023,Control,,digital,yes,yes,no,no,,yes
+PMC10918504,https://pmc.ncbi.nlm.nih.gov/articles/PMC10918504/,Syndromic testing 2024,Control,,clinical,partial,yes,yes,no,No serious adverse events were observed,yes
+PMC9379743,https://pmc.ncbi.nlm.nih.gov/articles/PMC9379743/,Internet ERP Tourette 2022,Control,,digital,yes,yes,no,no,,yes
+PMC11662253,https://pmc.ncbi.nlm.nih.gov/articles/PMC11662253/,Pharmacist-led management 2024,Control,,clinical,yes,yes,no,no,,yes
+PMC11581659,https://pmc.ncbi.nlm.nih.gov/articles/PMC11581659/,COMPASS stroke rehabilitation 2024,Control,,clinical,no,no,no,no,,no
+PMC7557506,https://pmc.ncbi.nlm.nih.gov/articles/PMC7557506/,Resiliency dyads 2020,Control,,clinical,no,no,no,no,,no
+PMC11589799,https://pmc.ncbi.nlm.nih.gov/articles/PMC11589799/,Colorectal outreach 2024,Control,,clinical,no,no,no,no,,no
+PMC12151454,https://pmc.ncbi.nlm.nih.gov/articles/PMC12151454/,WeChat health behaviours 2025,Control,,digital,no,no,no,no,,no
+PMC10337336,https://pmc.ncbi.nlm.nih.gov/articles/PMC10337336/,Transdiagnostic digital intervention 2023,Control,,digital,no,no,no,unknown,,no
+PMC7381046,https://pmc.ncbi.nlm.nih.gov/articles/PMC7381046/,Telemonitoring heart failure 2020,Control,,digital,no,no,no,no,,no
+PMC8056293,https://pmc.ncbi.nlm.nih.gov/articles/PMC8056293/,Urinary incontinence app 2021,Control,,digital,yes,yes,no,no,,yes
+PMC8822426,https://pmc.ncbi.nlm.nih.gov/articles/PMC8822426/,Internet CBT chest pain 2022,Control,,digital,no,yes,yes,no,did not report any serious adverse events in the telephone contacts with the therapist,yes
+PMC12587017,https://pmc.ncbi.nlm.nih.gov/articles/PMC12587017/,DEMETRA weight loss 2025,Control,,digital,partial,yes,yes,no,None of the reported AEs was considered related to the device or the study intervention,yes
+PMC8463950,https://pmc.ncbi.nlm.nih.gov/articles/PMC8463950/,Empowered Relief 2021,Control,,digital,no,no,no,no,,no
+PMC12510439,https://pmc.ncbi.nlm.nih.gov/articles/PMC12510439/,re.flex knee 2025,Control,,digital,yes,no,yes,no,No intervention-related serious adverse events were reported,yes
+PMC7097721,https://pmc.ncbi.nlm.nih.gov/articles/PMC7097721/,MeMo cognitive training 2020,Control,,digital,no,no,no,no,,no
+PMC12283064,https://pmc.ncbi.nlm.nih.gov/articles/PMC12283064/,VR cycling depression 2025,Control,,digital,yes,yes,yes,no,None of the patients in any of the 3 groups reported experiencing any adverse events,yes
+PMC8848232,https://pmc.ncbi.nlm.nih.gov/articles/PMC8848232/,MyCourse alcohol 2022,Control,,digital,no,no,no,no,,no
+PMC7016618,https://pmc.ncbi.nlm.nih.gov/articles/PMC7016618/,Lock to Live 2020,Control,,clinical,no,no,no,no,,no
+PMC12082059,https://pmc.ncbi.nlm.nih.gov/articles/PMC12082059/,Physician education platform 2025,Control,,digital,no,no,no,no,,no
+PMC10337399,https://pmc.ncbi.nlm.nih.gov/articles/PMC10337399/,TCM prediabetes app 2023,Control,,digital,no,no,yes,no,No adverse events were reported during the study period,yes
+PMC7445610,https://pmc.ncbi.nlm.nih.gov/articles/PMC7445610/,LowSalt4Life 2020,Control,,digital,no,no,no,no,,no
+PMC11034422,https://pmc.ncbi.nlm.nih.gov/articles/PMC11034422/,Gout continuous care 2024,Control,,digital,no,no,no,no,,no
+PMC8576562,https://pmc.ncbi.nlm.nih.gov/articles/PMC8576562/,Psoriasis app 2021,Control,,digital,no,no,no,no,,no
+PMC8406114,https://pmc.ncbi.nlm.nih.gov/articles/PMC8406114/,Digital cancer pain care 2021,Control,,digital,yes,yes,no,no,,yes
+PMC8317035,https://pmc.ncbi.nlm.nih.gov/articles/PMC8317035/,Life-skills adolescents 2021,Control,,digital,no,no,no,no,,no
+PMC8164115,https://pmc.ncbi.nlm.nih.gov/articles/PMC8164115/,Txt2Prevent 2021,Control,,digital,no,no,no,no,,no
+PMC8414298,https://pmc.ncbi.nlm.nih.gov/articles/PMC8414298/,Bowel preparation app 2021,Control,,digital,no,no,no,no,,yes
+PMC12592896,https://pmc.ncbi.nlm.nih.gov/articles/PMC12592896/,Headspace transdiagnostic 2025,Control,,digital,yes,no,yes,no,No serious adverse events were reported during the study,yes
+PMC10495851,https://pmc.ncbi.nlm.nih.gov/articles/PMC10495851/,Veterans app 2023,Control,,digital,no,no,no,no,,yes
+PMC8976249,https://pmc.ncbi.nlm.nih.gov/articles/PMC8976249/,Mindfulness app 2022,Control,,digital,no,no,no,no,,no
+PMC8080491,https://pmc.ncbi.nlm.nih.gov/articles/PMC8080491/,Online relaxation 2020,Control,,digital,no,no,no,no,,no
+PMC9123544,https://pmc.ncbi.nlm.nih.gov/articles/PMC9123544/,VR behavioural activation 2022,Control,,digital,yes,no,yes,no,no adverse events were reported throughout the duration of the study,yes
+PMC10131636,https://pmc.ncbi.nlm.nih.gov/articles/PMC10131636/,Wellbeing app 2023,Control,,digital,no,no,no,no,,no
+PMC8277365,https://pmc.ncbi.nlm.nih.gov/articles/PMC8277365/,SWAP IT lunchboxes 2021,Control,,digital,partial,no,no,no,,yes
+PMC7551118,https://pmc.ncbi.nlm.nih.gov/articles/PMC7551118/,Human vs computer exercise instruction 2020,Control,,digital,no,no,yes,no,No harms or unintended effects occurred during the study,yes
+PMC12750077,https://pmc.ncbi.nlm.nih.gov/articles/PMC12750077/,SMARTFAMILY2.0 2025,Control,,digital,no,no,no,no,,no
+PMC12334111,https://pmc.ncbi.nlm.nih.gov/articles/PMC12334111/,Auricle vaccine chatbot 2025,AI,ml,digital,yes,no,yes,no,No direct intervention-related injuries or adverse effects were reported,yes
+PMC12752006,https://pmc.ncbi.nlm.nih.gov/articles/PMC12752006/,Hypotension Prediction Index 2025,AI,ml,clinical,partial,yes,no,yes,,yes
+PMC9039822,https://pmc.ncbi.nlm.nih.gov/articles/PMC9039822/,PACO older adults 2022,AI,unclear,digital,no,no,no,no,,no
+PMC11365594,https://pmc.ncbi.nlm.nih.gov/articles/PMC11365594/,Microbiome AI diet IBS 2024,AI,ml,digital,no,no,no,no,,yes
+PMC12798473,https://pmc.ncbi.nlm.nih.gov/articles/PMC12798473/,Amanda relationship chatbot 2025,AI,llm,digital,no,no,no,no,,yes
+PMC8760455,https://pmc.ncbi.nlm.nih.gov/articles/PMC8760455/,XiaoNan depression chatbot 2022,AI,ml,digital,no,no,yes,no,No adverse events were observed in the trial,yes
+PMC12909003,https://pmc.ncbi.nlm.nih.gov/articles/PMC12909003/,US2.ai echo workflow 2025,AI,ml,clinical,no,no,no,no,,no
+PMC13488134,https://pmc.ncbi.nlm.nih.gov/articles/PMC13488134/,AIM-CHD 2026,AI,rule,clinical,yes,yes,yes,no,No adverse events were deemed related to the study intervention,yes
+PMC10300712,https://pmc.ncbi.nlm.nih.gov/articles/PMC10300712/,SELFBACK 2023,AI,ml,digital,yes,yes,no,no,,yes
+PMC11840361,https://pmc.ncbi.nlm.nih.gov/articles/PMC11840361/,STARS Jordan 2025,AI,rule,digital,partial,no,yes,no,No adverse events nor serious adverse events were reported,yes
+PMC13491411,https://pmc.ncbi.nlm.nih.gov/articles/PMC13491411/,Digital stress chatbots 2026,AI,llm,digital,no,no,no,no,,no
+PMC11237786,https://pmc.ncbi.nlm.nih.gov/articles/PMC11237786/,MISHA 2024,AI,rule,digital,no,no,no,no,,no
+PMC10359989,https://pmc.ncbi.nlm.nih.gov/articles/PMC10359989/,Methamphetamine chatbot 2023,AI,ml,digital,no,yes,yes,no,No harm or unintended effects were reported in either group,yes
+PMC13004692,https://pmc.ncbi.nlm.nih.gov/articles/PMC13004692/,PreA care transitions 2026,AI,llm,digital,no,no,no,no,,no
+PMC13402774,https://pmc.ncbi.nlm.nih.gov/articles/PMC13402774/,ChatGPT vs human procrastination 2026,AI,llm,digital,yes,yes,yes,no,"no serious adverse events (SAEs) such as hospitalization, suicidality, or mental breakdown were recorded",yes
+PMC10407813,https://pmc.ncbi.nlm.nih.gov/articles/PMC10407813/,Woebot postpartum 2023,AI,ml,digital,no,no,no,no,,no
+PMC8391753,https://pmc.ncbi.nlm.nih.gov/articles/PMC8391753/,Tess Argentina 2021,AI,ml,digital,no,no,no,no,,no
+PMC10695084,https://pmc.ncbi.nlm.nih.gov/articles/PMC10695084/,Dr AI back pain 2023,AI,ml,digital,no,no,no,no,,yes
+PMC12618418,https://pmc.ncbi.nlm.nih.gov/articles/PMC12618418/,YOLO polyp detection 2025,AI,ml,endoscopy,partial,yes,yes,no,Adverse events including bleeding and perforation did not occur in either colonoscopy group,yes
+PMC7677021,https://pmc.ncbi.nlm.nih.gov/articles/PMC7677021/,My Diabetes Coach 2020,AI,unclear,digital,no,no,no,no,,no
+PMC12848485,https://pmc.ncbi.nlm.nih.gov/articles/PMC12848485/,Hypertension telerehabilitation 2026,AI,ml,digital,partial,no,yes,no,no serious adverse events related to the AI-assisted telerehabilitation intervention,yes
+PMC9754978,https://pmc.ncbi.nlm.nih.gov/articles/PMC9754978/,Diabetic retinopathy Rwanda 2022,AI,ml,clinical,no,no,no,no,,no
+PMC11038826,https://pmc.ncbi.nlm.nih.gov/articles/PMC11038826/,Linked-color CADe 2024,AI,ml,endoscopy,no,yes,no,no,,yes
+PMC11950923,https://pmc.ncbi.nlm.nih.gov/articles/PMC11950923/,ESA dosing hemodialysis 2025,AI,ml,clinical,partial,yes,no,no,,yes
+PMC12958658,https://pmc.ncbi.nlm.nih.gov/articles/PMC12958658/,REC radiology chatbot 2026,AI,llm,digital,partial,no,yes,no,No serious adverse events related to REC occurred during the trial period,yes
+PMC13916883,https://pmc.ncbi.nlm.nih.gov/articles/PMC13916883/,Shoulder arthroplasty chatbot 2026,AI,rule,digital,no,no,no,no,,no
+PMC10779423,https://pmc.ncbi.nlm.nih.gov/articles/PMC10779423/,Spinal cord motion analysis 2023,AI,ml,digital,no,no,no,no,,no
+PMC12509012,https://pmc.ncbi.nlm.nih.gov/articles/PMC12509012/,Pneumococcal hybrid chatbot 2025,AI,ml,digital,no,no,no,no,,no
+PMC12238029,https://pmc.ncbi.nlm.nih.gov/articles/PMC12238029/,LLM preoperative education 2025,AI,llm,clinical,yes,yes,yes,no,No adverse events related to the preoperative consultation occurred in any group,yes
+PMC13762686,https://pmc.ncbi.nlm.nih.gov/articles/PMC13762686/,RAG chatbot kidney disease 2026,AI,llm,digital,no,no,no,no,,no
+PMC7267999,https://pmc.ncbi.nlm.nih.gov/articles/PMC7267999/,Stair-climbing chatbot 2020,AI,rule,digital,no,no,no,no,,yes
+PMC12176647,https://pmc.ncbi.nlm.nih.gov/articles/PMC12176647/,HPV vaccine chatbot 2025,AI,llm,digital,yes,no,yes,no,No adverse events were reported during the study,yes
+PMC9547337,https://pmc.ncbi.nlm.nih.gov/articles/PMC9547337/,TEO stress agent 2022,AI,ml,digital,no,no,no,no,,no
+PMC10851123,https://pmc.ncbi.nlm.nih.gov/articles/PMC10851123/,BalanceUP headache 2024,AI,unclear,digital,yes,no,yes,no,No notable adverse effects were observed owing to the use of BalanceUP,yes
+PMC9892476,https://pmc.ncbi.nlm.nih.gov/articles/PMC9892476/,CADEYE Lynch 2022,AI,ml,endoscopy,yes,yes,yes,no,No AEs were observed in any of the study arms,yes
+PMC6906616,https://pmc.ncbi.nlm.nih.gov/articles/PMC6906616/,Vik breast cancer chatbot 2019,AI,ml,digital,no,no,no,no,,no
+PMC12533671,https://pmc.ncbi.nlm.nih.gov/articles/PMC12533671/,AI-ECG atrial fibrillation 2025,AI,ml,clinical,partial,yes,no,no,,yes
+PMC12607807,https://pmc.ncbi.nlm.nih.gov/articles/PMC12607807/,PolyDeep 2025,AI,ml,endoscopy,no,no,no,no,,no
+PMC13755777,https://pmc.ncbi.nlm.nih.gov/articles/PMC13755777/,Saemi cognitive chatbot 2026,AI,ml,digital,yes,no,yes,no,No intervention-related adverse events were reported in either group,yes
+PMC10550906,https://pmc.ncbi.nlm.nih.gov/articles/PMC10550906/,Autonomous diabetic eye exam 2023,AI,ml,clinical,no,no,no,no,,no
+PMC12852673,https://pmc.ncbi.nlm.nih.gov/articles/PMC12852673/,EAGLE colonoscopy 2025,AI,ml,endoscopy,yes,yes,yes,no,"feasibility, efficacy, and safety of a real-time cloud-based polyp CADe system",yes
+PMC11766411,https://pmc.ncbi.nlm.nih.gov/articles/PMC11766411/,CAD EYE screening colonoscopy 2025,AI,ml,endoscopy,partial,yes,yes,no,No adverse events were recorded,yes
+PMC13735853,https://pmc.ncbi.nlm.nih.gov/articles/PMC13735853/,Rosie maternal chatbot 2026,AI,llm,digital,no,no,yes,no,No intervention-related adverse events were reported in either group,yes
+PMC9523020,https://pmc.ncbi.nlm.nih.gov/articles/PMC9523020/,IRIS Barrett 2022,AI,ml,endoscopy,no,no,yes,no,"There were four device malfunctions, but none resulted in an adverse event",yes
+PMC11315670,https://pmc.ncbi.nlm.nih.gov/articles/PMC11315670/,Cory COVID-Bot 2024,AI,unclear,digital,no,no,no,no,,no
+PMC12147261,https://pmc.ncbi.nlm.nih.gov/articles/PMC12147261/,Tsai AI-ECG inpatients 2025,AI,ml,clinical,no,no,no,no,,no
+PMC11524745,https://pmc.ncbi.nlm.nih.gov/articles/PMC11524745/,PENTAX DISCOVERY CADe 2024,AI,ml,endoscopy,no,no,no,no,,no
+PMC11440712,https://pmc.ncbi.nlm.nih.gov/articles/PMC11440712/,H pylori AI endoscopy 2024,AI,ml,endoscopy,no,no,no,no,,no
+PMC13869190,https://pmc.ncbi.nlm.nih.gov/articles/PMC13869190/,Dementia carer chatbot 2026,AI,llm,digital,no,no,yes,no,No adverse events or cyber incidents were reported during the trial,yes
+PMC13737348,https://pmc.ncbi.nlm.nih.gov/articles/PMC13737348/,Rosie en Espanol 2026,AI,llm,digital,no,no,yes,no,No study-related serious adverse events were reported during this pilot,yes
+PMC12783782,https://pmc.ncbi.nlm.nih.gov/articles/PMC12783782/,MARS-ED 2025,AI,ml,clinical,no,no,no,no,,yes
+PMC8525182,https://pmc.ncbi.nlm.nih.gov/articles/PMC8525182/,Xu colonoscopy 2021,AI,ml,endoscopy,no,no,yes,no,No adverse events related to system use occurred during the study,yes
+PMC12864920,https://pmc.ncbi.nlm.nih.gov/articles/PMC12864920/,WeChat orthopaedic agent 2026,AI,llm,digital,no,no,yes,no,no adverse consequences resulted from these incidents,yes
+PMC12923516,https://pmc.ncbi.nlm.nih.gov/articles/PMC12923516/,CoMET deterioration 2026,AI,ml,clinical,partial,no,no,no,,yes
+PMC13247808,https://pmc.ncbi.nlm.nih.gov/articles/PMC13247808/,HPV chatbot vs materials 2026,AI,llm,digital,no,no,no,no,,no
+PMC12079066,https://pmc.ncbi.nlm.nih.gov/articles/PMC12079066/,Topic-based chatbots 2025,AI,rule,digital,yes,no,yes,unknown,No instance of serious adverse events was reported throughout the study period,yes
+PMC12880911,https://pmc.ncbi.nlm.nih.gov/articles/PMC12880911/,P&P Care chatbot 2026,AI,llm,digital,no,no,no,no,,yes
+PMC11167325,https://pmc.ncbi.nlm.nih.gov/articles/PMC11167325/,ELME stress chatbot 2024,AI,rule,digital,no,no,no,no,,yes
+PMC13647142,https://pmc.ncbi.nlm.nih.gov/articles/PMC13647142/,Cancer predisposition chatbot 2026,AI,rule,digital,no,no,no,no,,yes
+PMC12022524,https://pmc.ncbi.nlm.nih.gov/articles/PMC12022524/,Moa procrastination 2025,AI,llm,digital,no,no,no,no,,no
+PMC9540709,https://pmc.ncbi.nlm.nih.gov/articles/PMC9540709/,ENDOANGEL anaesthesia 2022,AI,ml,endoscopy,yes,yes,no,no,,yes
+PMC10784572,https://pmc.ncbi.nlm.nih.gov/articles/PMC10784572/,ACCESS diabetic eye exam 2024,AI,ml,clinical,partial,no,yes,no,There were no adverse events during the study visits or fundus photography,yes
+PMC9399636,https://pmc.ncbi.nlm.nih.gov/articles/PMC9399636/,Smart-doctor paediatrics 2022,AI,ml,clinical,partial,no,no,no,,yes
+PMC11385050,https://pmc.ncbi.nlm.nih.gov/articles/PMC11385050/,BRIDGE genetics chatbot 2024,AI,ml,digital,no,no,no,no,,no
+PMC13385896,https://pmc.ncbi.nlm.nih.gov/articles/PMC13385896/,RTID ileostomy 2026,AI,ml,clinical,partial,yes,no,yes,,yes
+PMC13053717,https://pmc.ncbi.nlm.nih.gov/articles/PMC13053717/,EndoMind private practice 2026,AI,ml,endoscopy,no,no,no,no,,yes
+PMC11559106,https://pmc.ncbi.nlm.nih.gov/articles/PMC11559106/,AI prostate biopsy 2024,AI,ml,clinical,no,no,no,no,,no
+PMC10337468,https://pmc.ncbi.nlm.nih.gov/articles/PMC10337468/,Topity body image 2023,AI,rule,digital,no,no,no,no,,no
+PMC12136242,https://pmc.ncbi.nlm.nih.gov/articles/PMC12136242/,CAD EYE trainees 2023,AI,ml,endoscopy,yes,no,no,no,,yes
+PMC8660785,https://pmc.ncbi.nlm.nih.gov/articles/PMC8660785/,MyCoach SmartText 2021,AI,ml,digital,partial,no,yes,no,There were no adverse events during the intervention period,yes
+PMC6510889,https://pmc.ncbi.nlm.nih.gov/articles/PMC6510889/,CC-Cruiser 2019,AI,ml,clinical,no,no,no,no,,no
+PMC11303891,https://pmc.ncbi.nlm.nih.gov/articles/PMC11303891/,QuitBot 2024,AI,rule,digital,no,no,no,no,,yes
+PMC10413073,https://pmc.ncbi.nlm.nih.gov/articles/PMC10413073/,Stressbot 2023,AI,rule,digital,no,no,no,no,,no
+PMC10993129,https://pmc.ncbi.nlm.nih.gov/articles/PMC10993129/,Fido CBT chatbot 2024,AI,ml,digital,no,no,no,no,,no
+PMC7165314,https://pmc.ncbi.nlm.nih.gov/articles/PMC7165314/,SELMA pain chatbot 2020,AI,rule,digital,no,no,no,no,,no
+PMC11344672,https://pmc.ncbi.nlm.nih.gov/articles/PMC11344672/,AI postpartum blood pressure 2024,AI,unclear,clinical,no,no,no,no,,no
+PMC11424957,https://pmc.ncbi.nlm.nih.gov/articles/PMC11424957/,PROSCA prostate chatbot 2024,AI,ml,digital,no,no,no,no,,no
+PMC10495860,https://pmc.ncbi.nlm.nih.gov/articles/PMC10495860/,Influenza vaccination chatbot 2023,AI,rule,digital,no,no,no,no,,no
+PMC9971841,https://pmc.ncbi.nlm.nih.gov/articles/PMC9971841/,Hwang emergency X-ray 2023,AI,ml,clinical,no,no,no,no,,no
+PMC13037975,https://pmc.ncbi.nlm.nih.gov/articles/PMC13037975/,MADLAD dispatch 2026,AI,ml,clinical,partial,no,yes,no,none were identified,yes
+PMC12645333,https://pmc.ncbi.nlm.nih.gov/articles/PMC12645333/,HIV self-testing chatbot 2025,AI,ml,digital,no,no,no,no,,yes
+PMC12825897,https://pmc.ncbi.nlm.nih.gov/articles/PMC12825897/,Endoscopic ultrasound navigation 2025,AI,ml,endoscopy,partial,no,yes,no,No major adverse events were reported during the study period,yes
+PMC11662185,https://pmc.ncbi.nlm.nih.gov/articles/PMC11662185/,Self-help conversational agent 2024,AI,rule,digital,no,no,no,no,,no
+PMC9152724,https://pmc.ncbi.nlm.nih.gov/articles/PMC9152724/,Step Away bot 2022,AI,ml,digital,no,no,no,no,,no
+PMC10523222,https://pmc.ncbi.nlm.nih.gov/articles/PMC10523222/,Squat posture app 2023,AI,ml,digital,no,no,no,no,,no
+PMC11512038,https://pmc.ncbi.nlm.nih.gov/articles/PMC11512038/,Multicentre AI colonoscopy 2024,AI,ml,endoscopy,yes,no,no,no,,yes
+PMC12831264,https://pmc.ncbi.nlm.nih.gov/articles/PMC12831264/,Endocuff vs AI colonoscopy 2025,AI,ml,endoscopy,partial,no,yes,no,There was no complication during the study,yes
+PMC13273208,https://pmc.ncbi.nlm.nih.gov/articles/PMC13273208/,OPBot osteoporosis 2026,AI,llm,digital,no,no,no,no,,no
+PMC5559098,https://pmc.ncbi.nlm.nih.gov/articles/PMC5559098/,Gabby conversational agent 2017,AI,unclear,digital,yes,no,no,no,,yes
+PMC6913733,https://pmc.ncbi.nlm.nih.gov/articles/PMC6913733/,Vivibot 2019,AI,rule,digital,no,no,no,no,,no
+PMC13270165,https://pmc.ncbi.nlm.nih.gov/articles/PMC13270165/,ChulaCancer chatbot 2026,AI,rule,digital,yes,yes,no,no,,yes
+PMC8321985,https://pmc.ncbi.nlm.nih.gov/articles/PMC8321985/,YOLO tandem colonoscopy 2020,AI,ml,endoscopy,no,no,no,no,,yes
+PMC11091805,https://pmc.ncbi.nlm.nih.gov/articles/PMC11091805/,Digital human vs chatbot 2024,AI,ml,digital,no,no,no,no,,no
+PMC9680932,https://pmc.ncbi.nlm.nih.gov/articles/PMC9680932/,XiaoE chatbot 2022,AI,ml,digital,no,no,no,no,,no
+PMC11564097,https://pmc.ncbi.nlm.nih.gov/articles/PMC11564097/,iDAScore embryo selection 2024,AI,ml,clinical,partial,no,yes,no,No medical adverse events were recorded,yes
+PMC12144468,https://pmc.ncbi.nlm.nih.gov/articles/PMC12144468/,Generative Woebot 2025,AI,llm,digital,yes,no,yes,no,There were no serious or device-related adverse events,yes
+PMC11178212,https://pmc.ncbi.nlm.nih.gov/articles/PMC11178212/,Danish SMS chatbot 2024,AI,unclear,digital,no,no,no,no,,no
+PMC11485252,https://pmc.ncbi.nlm.nih.gov/articles/PMC11485252/,AI cardiomyopathy screening Nigeria 2024,AI,ml,clinical,partial,yes,yes,no,There were no serious adverse events reported in relation to study participation as defined in the study protocol,yes
+PMC11176869,https://pmc.ncbi.nlm.nih.gov/articles/PMC11176869/,Wysa chronic disease 2024,AI,ml,digital,no,no,no,no,,no
+PMC13615972,https://pmc.ncbi.nlm.nih.gov/articles/PMC13615972/,ML momentary intervention youth 2026,AI,ml,digital,yes,no,yes,no,"No serious adverse events were recorded during the study, supporting safety",yes
+PMC13102284,https://pmc.ncbi.nlm.nih.gov/articles/PMC13102284/,ChatMind 2026,AI,llm,digital,no,no,yes,no,No safety incidents or adverse events were reported during the study,yes
+PMC13075628,https://pmc.ncbi.nlm.nih.gov/articles/PMC13075628/,ML PSA decision aid 2026,AI,ml,clinical,no,no,no,no,,no
+PMC13144116,https://pmc.ncbi.nlm.nih.gov/articles/PMC13144116/,Breast screening chatbot factorial 2026,AI,rule,digital,no,no,no,no,,no
+PMC12003177,https://pmc.ncbi.nlm.nih.gov/articles/PMC12003177/,TAILORED-AF 2025,AI,ml,clinical,yes,yes,yes,no,proved as safe as the PVI-only approach,yes
+PMC10818229,https://pmc.ncbi.nlm.nih.gov/articles/PMC10818229/,Rosie pilot 2024,AI,ml,digital,no,no,no,no,,no
+PMC12950329,https://pmc.ncbi.nlm.nih.gov/articles/PMC12950329/,ML septic shock support 2026,AI,ml,clinical,partial,yes,no,no,,yes
+PMC11478283,https://pmc.ncbi.nlm.nih.gov/articles/PMC11478283/,Telemonitoring decision support 2024,AI,unclear,clinical,no,no,no,no,,yes
+PMC11488162,https://pmc.ncbi.nlm.nih.gov/articles/PMC11488162/,ORACLE perioperative 2024,AI,ml,clinical,no,no,no,no,,yes
+PMC11232209,https://pmc.ncbi.nlm.nih.gov/articles/PMC11232209/,AI Tai Chi 2024,AI,ml,digital,no,no,no,no,,yes
+PMC11651722,https://pmc.ncbi.nlm.nih.gov/articles/PMC11651722/,iBrush periodontitis 2024,AI,unclear,digital,no,no,yes,no,No study-related adverse events were observed in the trial,yes
+PMC6084875,https://pmc.ncbi.nlm.nih.gov/articles/PMC6084875/,Shim chatbot 2017,AI,rule,digital,no,no,no,no,,yes
+PMC8423936,https://pmc.ncbi.nlm.nih.gov/articles/PMC8423936/,Woebot substance use 2021,AI,unclear,digital,yes,yes,no,no,,yes
+PMC8328289,https://pmc.ncbi.nlm.nih.gov/articles/PMC8328289/,Asthma decision support 2021,AI,ml,clinical,no,yes,yes,no,There were 0 serious adverse events resulting in death or breach of confidentiality in both intervention and control groups,yes
+PMC10201196,https://pmc.ncbi.nlm.nih.gov/articles/PMC10201196/,VOICE-COVID-19-II 2023,AI,unclear,clinical,no,no,no,no,,yes
+PMC10077642,https://pmc.ncbi.nlm.nih.gov/articles/PMC10077642/,ChemoFreeBot 2023,AI,unclear,digital,no,no,no,no,,yes
+PMC11405258,https://pmc.ncbi.nlm.nih.gov/articles/PMC11405258/,ScreenTrustMRI 2024,AI,ml,clinical,partial,no,no,no,,yes
+PMC10557965,https://pmc.ncbi.nlm.nih.gov/articles/PMC10557965/,AI-augmented insulin delivery 2023,AI,ml,clinical,no,no,yes,no,There were no serious adverse events,yes
+PMC10870789,https://pmc.ncbi.nlm.nih.gov/articles/PMC10870789/,AI-aided colonoscopy practice 2024,AI,unclear,endoscopy,yes,yes,yes,no,There were no immediate adverse events in either the AI-C or CC group,yes
+PMC11208490,https://pmc.ncbi.nlm.nih.gov/articles/PMC11208490/,AI muscle ultrasound ICU 2024,AI,unclear,clinical,no,no,no,no,,yes
+PMC7685924,https://pmc.ncbi.nlm.nih.gov/articles/PMC7685924/,Paediatric bowel prep app,Control,,digital,no,no,no,no,,no
+PMC13047332,https://pmc.ncbi.nlm.nih.gov/articles/PMC13047332/,Colonic decompression,Control,,endoscopy,partial,yes,yes,no,"No major procedure-related complications, such as bleeding or perforation, were observed in either group",yes
+PMC7584059,https://pmc.ncbi.nlm.nih.gov/articles/PMC7584059/,Cap-assisted colonoscopy tubing,Control,,endoscopy,yes,yes,yes,no,No serious AE was observed during and after the procedure of TET in either group,yes
+PMC11922172,https://pmc.ncbi.nlm.nih.gov/articles/PMC11922172/,Virtual reality vs sedation,Control,,endoscopy,partial,yes,no,no,,yes
+PMC9470372,https://pmc.ncbi.nlm.nih.gov/articles/PMC9470372/,Abdominal compression bandage,Control,,endoscopy,yes,yes,yes,no,"there were no adverse events, such as bleeding and perforation in both groups",yes
+PMC12071826,https://pmc.ncbi.nlm.nih.gov/articles/PMC12071826/,Endo-Wing,Control,,endoscopy,yes,no,yes,no,safe and reliable distal attachment device,yes
+PMC10470795,https://pmc.ncbi.nlm.nih.gov/articles/PMC10470795/,Cecal retroflexion,Control,,endoscopy,yes,no,yes,no,No serious complication occurred in any patient during 1 month of follow-up,yes
+PMC11973126,https://pmc.ncbi.nlm.nih.gov/articles/PMC11973126/,Immersive VR colonoscopy,Control,,endoscopy,no,no,yes,no,no adverse events occurred during the immersive experience,yes
+PMC9371537,https://pmc.ncbi.nlm.nih.gov/articles/PMC9371537/,Narrow-band imaging,Control,,endoscopy,no,no,yes,no,No serious adverse events were reported among both groups during the entire study,yes
+PMC11008590,https://pmc.ncbi.nlm.nih.gov/articles/PMC11008590/,Patient navigation DVD,Control,,clinical,no,no,no,no,,no
+PMC10330012,https://pmc.ncbi.nlm.nih.gov/articles/PMC10330012/,Colonoscopy vs stool test,Control,,clinical,yes,no,no,no,,yes
+PMC10144327,https://pmc.ncbi.nlm.nih.gov/articles/PMC10144327/,Nine-minute withdrawal,Control,,endoscopy,no,no,yes,no,No adverse events were found,yes
+PMC8211489,https://pmc.ncbi.nlm.nih.gov/articles/PMC8211489/,Small-caliber colonoscope,Control,,endoscopy,partial,yes,yes,no,No AEs were observed in either group,yes
+PMC12829050,https://pmc.ncbi.nlm.nih.gov/articles/PMC12829050/,Multimodal bowel prep education,Control,,clinical,no,yes,no,no,,yes
+PMC8197876,https://pmc.ncbi.nlm.nih.gov/articles/PMC8197876/,Grid cap polyp measurement,Control,,endoscopy,no,no,no,no,,no
+PMC7201142,https://pmc.ncbi.nlm.nih.gov/articles/PMC7201142/,Retrograde inspection,Control,,endoscopy,no,no,no,no,,no
+PMC13291564,https://pmc.ncbi.nlm.nih.gov/articles/PMC13291564/,VR pain in colonoscopy,Control,,endoscopy,no,no,yes,no,No adverse events or unintended effects related to the intervention were observed in either group,yes
+PMC10881728,https://pmc.ncbi.nlm.nih.gov/articles/PMC10881728/,Stoma App,Control,,digital,no,yes,no,no,,yes
+PMC13156539,https://pmc.ncbi.nlm.nih.gov/articles/PMC13156539/,Mindfulness breast care app,Control,,digital,no,no,no,no,,no
+PMC9878327,https://pmc.ncbi.nlm.nih.gov/articles/PMC9878327/,Oliiki parenting app,Control,,digital,no,no,no,no,,no
+PMC11840373,https://pmc.ncbi.nlm.nih.gov/articles/PMC11840373/,MyChoices and LYNX,Control,,digital,no,no,yes,no,No social harms or adverse events were reported,yes
+PMC11968231,https://pmc.ncbi.nlm.nih.gov/articles/PMC11968231/,CareQOL app,Control,,digital,yes,no,no,no,,yes
+PMC9263095,https://pmc.ncbi.nlm.nih.gov/articles/PMC9263095/,BEAM app,Control,,digital,no,no,yes,no,There were no adverse events related to study participation,yes
+PMC11221181,https://pmc.ncbi.nlm.nih.gov/articles/PMC11221181/,Telerehabilitation older adults,Control,,digital,yes,no,yes,no,No serious adverse events were associated with the telerehabilitation program,yes
+PMC11699681,https://pmc.ncbi.nlm.nih.gov/articles/PMC11699681/,Diabetes dietary app,Control,,digital,no,no,no,no,,no
+PMC12224418,https://pmc.ncbi.nlm.nih.gov/articles/PMC12224418/,Postpartum nurse-led app,Control,,digital,no,no,yes,no,No adverse events occurred during the study period,yes
+PMC11607577,https://pmc.ncbi.nlm.nih.gov/articles/PMC11607577/,Smoke Free app,Control,,digital,no,no,no,no,,no
+PMC10186190,https://pmc.ncbi.nlm.nih.gov/articles/PMC10186190/,Nurse calls plus mHealth,Control,,digital,no,no,no,no,,yes
+PMC10504623,https://pmc.ncbi.nlm.nih.gov/articles/PMC10504623/,HIV self-assessment,Control,,digital,no,no,no,no,,no
+PMC11004607,https://pmc.ncbi.nlm.nih.gov/articles/PMC11004607/,BrighterSide,Control,,digital,yes,no,no,no,,yes
+PMC9650572,https://pmc.ncbi.nlm.nih.gov/articles/PMC9650572/,Depression activation app,Control,,digital,yes,no,no,no,,yes
+PMC10449800,https://pmc.ncbi.nlm.nih.gov/articles/PMC10449800/,Mindfulness vs dyad app,Control,,digital,no,no,no,no,,no
+PMC12991191,https://pmc.ncbi.nlm.nih.gov/articles/PMC12991191/,Hypertension app CKD,Control,,digital,no,no,yes,no,No adverse events related to app use were reported,yes
+PMC8353294,https://pmc.ncbi.nlm.nih.gov/articles/PMC8353294/,ProFibro app,Control,,digital,no,no,no,no,,no
+PMC7757616,https://pmc.ncbi.nlm.nih.gov/articles/PMC7757616/,DIABEO,Control,,digital,yes,no,no,no,,yes
+PMC12558103,https://pmc.ncbi.nlm.nih.gov/articles/PMC12558103/,Dementia carers Vietnam,Control,,digital,no,no,yes,no,No adverse effects or harms were reported by participants in the intervention group during the study period,yes
+PMC12579301,https://pmc.ncbi.nlm.nih.gov/articles/PMC12579301/,GUIDE app,Control,,digital,no,no,no,unknown,,no
+PMC11780296,https://pmc.ncbi.nlm.nih.gov/articles/PMC11780296/,Smiling Instead of Smoking,Control,,digital,no,no,no,no,,no
+PMC10257028,https://pmc.ncbi.nlm.nih.gov/articles/PMC10257028/,Blueprint coping skills,Control,,digital,partial,yes,no,no,,yes
+PMC10553342,https://pmc.ncbi.nlm.nih.gov/articles/PMC10553342/,Corporate sleep app,Control,,digital,no,no,no,unknown,,no
+PMC7055745,https://pmc.ncbi.nlm.nih.gov/articles/PMC7055745/,Apps vs supervised exercise,Control,,digital,no,yes,yes,no,none of these illnesses were related to the intervention,yes
+PMC12238790,https://pmc.ncbi.nlm.nih.gov/articles/PMC12238790/,Vocational school prevention app,Control,,digital,no,no,no,no,,no
+PMC11036548,https://pmc.ncbi.nlm.nih.gov/articles/PMC11036548/,Crush sexual health app,Control,,digital,no,no,no,no,,yes
+PMC13644689,https://pmc.ncbi.nlm.nih.gov/articles/PMC13644689/,App-based nutrition,Control,,digital,no,no,no,no,,no
+PMC7665949,https://pmc.ncbi.nlm.nih.gov/articles/PMC7665949/,Thought Spot,Control,,digital,no,no,yes,no,There were no reported adverse events or harms during the trial,yes
+PMC12857902,https://pmc.ncbi.nlm.nih.gov/articles/PMC12857902/,Pacer app SMART trial,Control,,digital,no,no,yes,no,There were no harmful events or unintended effects during the study,yes
+PMC7528847,https://pmc.ncbi.nlm.nih.gov/articles/PMC7528847/,B-Sure decision aid,Control,,clinical,no,no,no,no,,no
+PMC10194096,https://pmc.ncbi.nlm.nih.gov/articles/PMC10194096/,BRCA disclosure support,Control,,clinical,no,no,no,no,,yes
+PMC9009937,https://pmc.ncbi.nlm.nih.gov/articles/PMC9009937/,HPV vaccination decision support,Control,,clinical,partial,no,no,no,,yes
+PMC12853117,https://pmc.ncbi.nlm.nih.gov/articles/PMC12853117/,Lipid decision support,Control,,clinical,no,no,no,no,,no
+PMC9293940,https://pmc.ncbi.nlm.nih.gov/articles/PMC9293940/,Kidney failure risk support,Control,,clinical,no,no,no,no,,no
+PMC12766625,https://pmc.ncbi.nlm.nih.gov/articles/PMC12766625/,HN-STAR,Control,,clinical,yes,no,yes,no,none have been reported,yes
+PMC11718557,https://pmc.ncbi.nlm.nih.gov/articles/PMC11718557/,Cardiometabolic adherence support,Control,,clinical,partial,no,yes,no,showed no adverse safety signals for diagnosis-defined rates of hypoglycemia,yes
+PMC7267848,https://pmc.ncbi.nlm.nih.gov/articles/PMC7267848/,PROCEED birth decision tool,Control,,clinical,yes,yes,no,yes,,yes
+PMC5849292,https://pmc.ncbi.nlm.nih.gov/articles/PMC5849292/,CDS-AF,Control,,clinical,yes,yes,no,no,,yes
+PMC13671679,https://pmc.ncbi.nlm.nih.gov/articles/PMC13671679/,Musculoskeletal decision support,Control,,clinical,yes,no,yes,no,"Overall, the CDSS was judged to be safe, with no reports of patient harm",yes
+PMC8390722,https://pmc.ncbi.nlm.nih.gov/articles/PMC8390722/,CPR decision aid,Control,,clinical,no,no,no,no,,no
+PMC8686234,https://pmc.ncbi.nlm.nih.gov/articles/PMC8686234/,HIV follow-up support,Control,,clinical,no,no,no,no,,no
+PMC10247532,https://pmc.ncbi.nlm.nih.gov/articles/PMC10247532/,Pneumonia antibiotic support,Control,,clinical,partial,yes,no,no,,yes
+PMC6658854,https://pmc.ncbi.nlm.nih.gov/articles/PMC6658854/,Cardiovascular risk support,Control,,clinical,partial,no,no,no,,yes
+PMC9532364,https://pmc.ncbi.nlm.nih.gov/articles/PMC9532364/,Chemoprevention decision support,Control,,clinical,no,no,no,no,,no
+PMC6343239,https://pmc.ncbi.nlm.nih.gov/articles/PMC6343239/,E-STOPS tobacco support,Control,,clinical,no,no,no,no,,no
+PMC7368373,https://pmc.ncbi.nlm.nih.gov/articles/PMC7368373/,ARIES antimicrobial support,Control,,clinical,partial,yes,no,no,,yes
+PMC10364907,https://pmc.ncbi.nlm.nih.gov/articles/PMC10364907/,Age Gap breast cancer support,Control,,clinical,no,yes,no,no,,yes

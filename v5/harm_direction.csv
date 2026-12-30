@@ -1,0 +1,29 @@
+pmcid,trial,harm_measure,ai_group,comparison,direction,note
+PMC7215523,Smoking cessation recommender,people with a drug-related adverse event,14/120,13/120,more,
+PMC10692866,Voice insulin titration,non-severe hypoglycaemia episodes,11 episodes (16 people),10 episodes (16 people),more,events not people
+PMC7078808,Hypotension early warning,adverse events,33 events,30 events,more,serious events ending in death 0 vs 2
+PMC13488134,Coronary disease management,adverse clinical events,14/549,12/551,more,
+PMC13402774,Procrastination chatbot,people with a negative effect,12/26,10/25,more,comparison was a human agent
+PMC11485252,Heart screening Nigeria,deaths from any cause,12/587,3/608,more,HR 4.20 (1.18 to 14.87)
+PMC12003177,Tailored ablation,composite safety endpoint,8/187,5/183,more,deaths 2 vs 0; minor complications 15 vs 6
+PMC12950329,Septic shock support,30-day deaths,7/979,1/352,more,P=0.69
+PMC10366966,Therapy support platform,hospitalisation,0 (23 randomised),1 (24 randomised),less,
+PMC12752006,Hypotension prediction,people with a complication,11/25,11/24,less,third group 14/25
+PMC11950923,Anaemia drug dosing,hospitalisations,7 events,9 events,less,deaths 1 vs 1
+PMC12533671,AI-ECG,gastrointestinal bleeding,2.5% of 275,6.9% of 245,less,"HR 0.35 (0.15 to 0.85); post hoc"
+PMC12852673,EAGLE colonoscopy,adverse events,2 events (417 people),3 events (424 people),less,
+PMC9540709,Sedation monitoring,people with an adverse event during the procedure,14/76,27/78,less,P=0.023
+PMC13385896,Ileostomy decision model,anastomotic leak,9/382,10/368,less,
+PMC13270165,Chemotherapy chatbot,people with a grade 3 or higher event,1/20,2/20,less,
+PMC8423936,Substance use chatbot,serious adverse event,0,1,less,intervention zero implied not stated
+PMC10300712,SELFBACK,,,,not usable,no complete group comparison
+PMC12059970,Insulin titration,,,,not usable,no counts in main text
+PMC7893500,Knee decision aid,,0,0,zero in both,
+PMC10359989,Methamphetamine chatbot,,0,0,zero in both,
+PMC12618418,Polyp detection,,0,0,zero in both,
+PMC11038826,Linked-colour detection (mucosal injury only),,0,0,zero in both,
+PMC12238029,Preoperative education,,0,0,zero in both,
+PMC9892476,CADEYE Lynch,,0,0,zero in both,
+PMC11766411,CAD EYE screening,,0,0,zero in both,
+PMC8328289,Asthma decision support,,0,0,zero in both,
+PMC10870789,AI-aided colonoscopy,,0,0,zero in both,

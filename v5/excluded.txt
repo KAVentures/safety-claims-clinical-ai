@@ -1,0 +1,20 @@
+PMC13700359 protocol only
+PMC10575919 image-reader study
+PMC12558931 no patients
+NOT RETRIEVABLE after two tries: PMC12180831 PMC12850877 PMC9850273 PMC12822568 PMC13054503
+NOT RETRIEVABLE after one try (rate limit or site error): PMC13338417 PMC11208055 PMC12800677 PMC13595185 PMC11609650 PMC12505482 PMC13224616 PMC13083575
+PMC10990545 non-randomised pilot
+PMC8441328 abstract only
+CONTROLS NOT RETRIEVABLE after one try: PMC11874527 PMC13064456 PMC9881560 PMC7668526 PMC12667021 PMC13289145
+PMC5779750 protocol only
+CONTROLS NOT RETRIEVABLE after one try: PMC13250385 PMC11017239 PMC13831546 PMC12416506 PMC13423611 PMC11956210 PMC10906435 PMC13008804 PMC12261115
+PMC13007977 sub-analysis of a trial already included (PMC11589799)
+PMC9886135 describes itself as reporting secondary analyses
+PMC11171710 patients were not randomised between AI and comparison
+PMC12579342 intervention not AI
+PMC7353748 protocol only
+PMC12283417 methods not visible
+PMC9873107 cluster order not randomised (stepped-wedge, assigned by design)
+PMC10115627 randomised previously acquired echocardiograms, no patients in the trial
+PMC6419998 randomised clinicians, measured orders only
+PMC11811869 randomised departments, measured imaging requests only
